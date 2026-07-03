@@ -1,0 +1,127 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply text-ink bg-surface min-h-screen font-sans antialiased;
+  }
+}
+
+@layer components {
+  /* ── Light-mode card (existing) ── */
+  .card {
+    @apply bg-card rounded-[16px] border border-line shadow-card transition-all duration-200;
+  }
+  .card:hover {
+    @apply shadow-card-hover border-[#d0d5dd];
+  }
+
+  /* ── Dark-navy card (new workspace sections) ── */
+  .card-dark {
+    @apply rounded-xl border bg-[#0F1B2D] border-[#1E3A5F] transition-all duration-200;
+  }
+  .card-dark:hover {
+    box-shadow: 0 4px 24px rgba(37,99,235,0.1);
+    border-color: rgba(37,99,235,0.3);
+    transform: translateY(-1px);
+  }
+
+  .kpi-value {
+    @apply text-3xl font-bold tracking-tight text-ink;
+  }
+  .kpi-label {
+    @apply text-xs text-ink-soft uppercase tracking-wider font-medium;
+  }
+  .tag {
+    @apply inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-medium;
+  }
+
+  /* ── Badge chips for status indicators ── */
+  .badge-high   { @apply inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-semibold bg-emerald-500/15 text-emerald-300 border border-emerald-500/25; }
+  .badge-medium { @apply inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-semibold bg-amber-500/15   text-amber-300   border border-amber-500/25;   }
+  .badge-low    { @apply inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-semibold bg-red-500/15     text-red-300     border border-red-500/25;     }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
+
+/* ── Animations ──────────────────────────────────────────────────────────── */
+
+/* Entry fade + slide — existing */
+@keyframes fadeSlideUp {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0);    }
+}
+.animate-fade-slide-up {
+  animation: fadeSlideUp 0.4s ease-out both;
+}
+
+/* Shimmer skeleton ── */
+@keyframes shimmer {
+  0%   { background-position: -200% 0; }
+  100% { background-position:  200% 0; }
+}
+.skeleton {
+  background: linear-gradient(90deg, #1E3A5F 25%, #2A4A6F 50%, #1E3A5F 75%);
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite linear;
+  border-radius: 6px;
+}
+
+/* Generate AI Analysis button shimmer on hover */
+.btn-ai-shimmer {
+  position: relative;
+  overflow: hidden;
+}
+.btn-ai-shimmer::after {
+  content: '';
+  position: absolute;
+  top: 0; left: -75%;
+  width: 50%; height: 100%;
+  background: linear-gradient(120deg, transparent 30%, rgba(255,255,255,0.2) 50%, transparent 70%);
+  transform: skewX(-20deg);
+  opacity: 0;
+  transition: opacity 0.2s;
+}
+.btn-ai-shimmer:hover::after {
+  opacity: 1;
+  animation: shimmerBtn 0.7s ease-in-out;
+}
+@keyframes shimmerBtn {
+  0%   { left: -75%; }
+  100% { left: 125%;  }
+}
+
+/* Live pulsing dot (re-exports the Tailwind `animate-ping` for completeness) */
+@keyframes livePing {
+  0%, 100% { transform: scale(1);   opacity: 0.6; }
+  50%       { transform: scale(1.8); opacity: 0;   }
+}
+.live-dot::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 9999px;
+  background: #22C55E;
+  animation: livePing 1.6s cubic-bezier(0,0,0.2,1) infinite;
+}
+
+/* Score card glow on top-3 */
+.card-glow-blue {
+  box-shadow: 0 0 0 1px rgba(37,99,235,0.3), 0 4px 20px rgba(37,99,235,0.1);
+}
+.card-glow-amber {
+  box-shadow: 0 0 0 1px rgba(251,146,60,0.25), 0 4px 16px rgba(251,146,60,0.08);
+}
+
+/* Focus rings for accessibility */
+:focus-visible {
+  outline: 2px solid #2563EB;
+  outline-offset: 2px;
+}

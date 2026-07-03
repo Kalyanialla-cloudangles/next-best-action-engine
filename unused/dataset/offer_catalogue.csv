@@ -1,0 +1,11 @@
+offer_id,offer_name,category,channels_eligible,status
+CC_TRAVEL_01,Travel Rewards Card,Credit Card,"app, sms, rm_script",ACTIVE
+CC_CASHBACK_01,Cashback Credit Card,Credit Card,"app, sms, netbanking",ACTIVE
+HOME_LOAN_01,Home Loan Pre-approval,Loan,"rm_script, netbanking",ACTIVE
+PERSONAL_LOAN_01,Personal Loan Top-up,Loan,"app, sms",ACTIVE
+FD_UPGRADE_01,Fixed Deposit Upgrade,Deposit,"app, sms",ACTIVE
+TERM_INS_01,Term Insurance Plan,Insurance,"rm_script, app",ACTIVE
+HEALTH_INS_01,Health Insurance Plus,Insurance,"rm_script, sms",ACTIVE
+MF_SIP_01,Mutual Fund SIP Starter,Investment,"app, netbanking",ACTIVE
+FOREX_CARD_01,Forex Travel Card,Card,"app, sms",ACTIVE
+SAVINGS_UPGRADE_01,Premium Savings Upgrade,Account,"rm_script, netbanking",ACTIVE

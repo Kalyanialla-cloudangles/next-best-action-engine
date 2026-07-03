@@ -1,0 +1,62 @@
+{
+  "model_name": "credit_card_model",
+  "training_date": "2026-06-22T23:29:39.771585",
+  "feature_count": 106,
+  "metrics": {
+    "roc_auc": 0.636993,
+    "gini": 0.273987,
+    "ks_statistic": 0.203563,
+    "precision": 0.060748,
+    "recall": 0.539419,
+    "accuracy": 0.632345,
+    "precision_at_10": 0.1,
+    "true_positives": 260,
+    "false_positives": 4020,
+    "true_negatives": 7036,
+    "false_negatives": 222,
+    "positive_rate": 0.041775
+  },
+  "cat_cols": [
+    "employment_type",
+    "risk_segment",
+    "credit_score_bucket",
+    "age_cohort",
+    "engagement_tier"
+  ],
+  "cat_categories": {
+    "employment_type": [
+      "business",
+      "retired",
+      "salaried",
+      "self_employed",
+      "student",
+      "unemployed"
+    ],
+    "risk_segment": [
+      "deep_subprime",
+      "near_prime",
+      "prime",
+      "sub_prime"
+    ],
+    "credit_score_bucket": [
+      "deep_subprime",
+      "near_prime_high",
+      "near_prime_low",
+      "prime",
+      "sub_prime"
+    ],
+    "age_cohort": [
+      "baby_boomer",
+      "gen_x",
+      "gen_z",
+      "older_millennial",
+      "young_millennial"
+    ],
+    "engagement_tier": [
+      "active_30d",
+      "active_7d",
+      "churned",
+      "lapsed_90d"
+    ]
+  }
+}

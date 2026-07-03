@@ -1,0 +1,1001 @@
+customer_id,name,age,gender,city,city_tier,occupation,income_band,relationship_tenure_months,cibil_score,nps_score,marketing_consent,has_active_complaint,suppression_flag,signup_date,segment
+CUST000001,Aryan Maharaj,41,M,Lucknow,2,Teacher,3-6L,73,761,4,True,False,False,2020-06-20,Mass Market
+CUST000002,Udant Dewan,46,M,Vadodara,2,Software Engineer,6-10L,10,699,7,True,False,False,2025-08-23,Mid Income Salaried
+CUST000003,Gagan Sami,54,F,Jaipur,2,Business Owner,3-6L,169,648,8,True,False,False,2012-08-01,Mass Market
+CUST000004,Ayushman Chander,31,F,Hyderabad,1,Software Engineer,10-15L,43,763,6,True,False,False,2022-12-07,Mid Income Salaried
+CUST000005,Viraj Tiwari,26,M,Bangalore,1,Business Owner,3-6L,27,721,9,True,False,True,2024-03-31,Mass Market
+CUST000006,Rushil Saini,57,F,Chennai,1,Designer,6-10L,99,778,7,True,False,False,2018-05-02,Mid Income Salaried
+CUST000007,Saumya Mall,36,M,Jaipur,2,Banker,3-6L,20,771,7,True,False,False,2024-10-27,Mass Market
+CUST000008,Nathaniel Sami,47,M,Hyderabad,1,Doctor,15-25L,100,679,7,True,False,False,2018-04-02,HNI
+CUST000009,Arunima Dugal,33,M,Vadodara,2,Teacher,3-6L,174,627,3,True,False,False,2012-03-04,Mass Market
+CUST000010,Gayathri Chaudry,44,M,Bangalore,1,Software Engineer,6-10L,65,671,7,True,False,False,2021-02-15,Mid Income Salaried
+CUST000011,Lajita Chatterjee,44,F,Visakhapatnam,2,Banker,10-15L,17,651,4,True,False,False,2025-01-25,Mid Income Salaried
+CUST000012,Hemangini Lalla,49,F,Mumbai,1,Software Engineer,3-6L,148,769,6,True,False,False,2014-04-23,Mass Market
+CUST000013,Tripti Yadav,53,F,Bangalore,1,Designer,3-6L,66,803,8,True,False,True,2021-01-16,Mass Market
+CUST000014,Kritika Brar,67,M,Bangalore,1,Doctor,3-6L,59,791,8,True,False,False,2021-08-14,Mass Market
+CUST000015,Janaki Handa,45,F,Hyderabad,1,Designer,3-6L,43,746,6,True,False,False,2022-12-07,Mass Market
+CUST000016,Chakradev Kari,29,F,Lucknow,2,Teacher,3-6L,144,734,5,True,False,False,2014-08-21,Mass Market
+CUST000017,Fariq Kaul,46,F,Chennai,1,Software Engineer,3-6L,114,798,7,True,False,True,2017-02-06,Mass Market
+CUST000018,Lajita Mall,28,M,Pune,1,Teacher,10-15L,132,751,4,True,False,False,2015-08-16,Mid Income Salaried
+CUST000019,Janya Gaba,64,M,Delhi,1,Banker,6-10L,44,766,6,False,False,False,2022-11-07,Mid Income Salaried
+CUST000020,Isha Kadakia,58,F,Jaipur,2,Designer,6-10L,31,852,9,True,False,False,2023-12-02,Mid Income Salaried
+CUST000021,Ekbal Garg,41,M,Pune,1,Teacher,3-6L,148,763,9,True,False,False,2014-04-23,Mass Market
+CUST000022,Nihal Shere,37,F,Hyderabad,1,Business Owner,10-15L,35,700,9,False,False,False,2023-08-04,Mid Income Salaried
+CUST000023,Anamika Kanda,59,F,Bangalore,1,Consultant,25L+,179,689,8,True,False,False,2011-10-06,HNI
+CUST000024,Daksh Karnik,49,M,Pune,1,Banker,15-25L,118,766,6,True,False,False,2016-10-09,HNI
+CUST000025,Diya Rattan,45,M,Guwahati,3,Doctor,6-10L,153,800,9,True,False,False,2013-11-24,Mid Income Salaried
+CUST000026,Dominic Kakar,29,F,Bangalore,1,Business Owner,3-6L,11,717,3,True,False,False,2025-07-24,Mass Market
+CUST000027,Simon Tata,45,F,Mumbai,1,Software Engineer,6-10L,149,805,6,True,False,True,2014-03-24,Mid Income Salaried
+CUST000028,Tara Dhar,30,M,Delhi,1,Business Owner,3-6L,171,592,9,True,False,False,2012-06-02,Mass Market
+CUST000029,Liam Koshy,31,F,Bangalore,1,Government Employee,3-6L,89,716,8,True,False,False,2019-02-26,Mass Market
+CUST000030,Priya Rastogi,39,F,Lucknow,2,Banker,6-10L,74,717,7,True,False,False,2020-05-21,Mid Income Salaried
+CUST000031,Theodore Devi,36,M,Nagpur,2,Business Owner,3-6L,169,673,8,True,False,False,2012-08-01,Mass Market
+CUST000032,Gavin Batta,58,M,Coimbatore,2,Consultant,6-10L,126,875,9,True,False,False,2016-02-12,Mid Income Salaried
+CUST000033,Michael Dutta,25,F,Pune,1,Banker,3-6L,102,716,9,False,False,False,2018-02-01,Mass Market
+CUST000034,Devansh Rajan,56,M,Mumbai,1,Teacher,6-10L,145,693,9,True,False,False,2014-07-22,Mid Income Salaried
+CUST000035,Upadhriti Wadhwa,44,M,Mumbai,1,Consultant,10-15L,18,722,9,True,False,False,2024-12-26,Mid Income Salaried
+CUST000036,Advay Contractor,25,M,Chennai,1,Doctor,25L+,23,590,8,True,False,False,2024-07-29,HNI
+CUST000037,Harini Choudhury,33,M,Hyderabad,1,Designer,3-6L,148,701,8,True,True,True,2014-04-23,Mass Market
+CUST000038,Radhika Dugar,38,F,Mumbai,1,Software Engineer,6-10L,147,784,8,True,False,False,2014-05-23,Mid Income Salaried
+CUST000039,Aarush Lall,27,M,Surat,2,Software Engineer,3-6L,36,679,7,True,False,False,2023-07-05,Mass Market
+CUST000040,Yashica Cherian,47,F,Jaipur,2,Software Engineer,6-10L,147,706,7,True,False,False,2014-05-23,Mid Income Salaried
+CUST000041,Yashica Issac,41,F,Raipur,3,Banker,25L+,20,805,3,True,False,False,2024-10-27,HNI
+CUST000042,Kashvi Edwin,50,M,Mumbai,1,Banker,3-6L,144,807,7,False,False,False,2014-08-21,Mass Market
+CUST000043,Ekiya Suresh,40,M,Bangalore,1,Teacher,3-6L,30,791,7,True,False,False,2024-01-01,Mass Market
+CUST000044,Isaac Patil,23,M,Bangalore,1,Business Owner,3-6L,165,690,6,True,False,False,2012-11-29,Mass Market
+CUST000045,Wriddhish Bhardwaj,66,F,Pune,1,Doctor,10-15L,73,704,8,True,False,False,2020-06-20,Mid Income Salaried
+CUST000046,Farhan Chada,62,M,Mumbai,1,Government Employee,10-15L,144,668,9,True,False,False,2014-08-21,Mid Income Salaried
+CUST000047,Ekapad Walia,45,M,Ranchi,3,Teacher,3-6L,97,655,6,True,False,False,2018-07-01,Mass Market
+CUST000048,Kabir Soman,31,M,Jaipur,2,Government Employee,3-6L,13,652,4,True,False,False,2025-05-25,Mass Market
+CUST000049,Alka Wable,34,M,Kolkata,1,Consultant,10-15L,107,680,10,True,False,False,2017-09-04,Mid Income Salaried
+CUST000050,Siddharth Zacharia,31,F,Guwahati,3,Doctor,25L+,48,653,8,True,False,False,2022-07-10,HNI
+CUST000051,Devika Rastogi,23,F,Lucknow,2,Government Employee,10-15L,66,618,5,True,False,False,2021-01-16,Mid Income Salaried
+CUST000052,Raksha Varughese,30,F,Bangalore,1,Consultant,15-25L,59,734,9,True,False,False,2021-08-14,HNI
+CUST000053,Jai Kota,44,M,Pune,1,Government Employee,3-6L,171,735,6,True,False,False,2012-06-02,Mass Market
+CUST000054,Devansh Nigam,53,F,Mumbai,1,Software Engineer,3-6L,133,831,8,True,False,False,2015-07-17,Mass Market
+CUST000055,Victor Kannan,45,M,Delhi,1,Designer,3-6L,69,677,7,True,False,False,2020-10-18,Mass Market
+CUST000056,Ekavir Bhargava,40,M,Ahmedabad,2,Banker,6-10L,91,739,9,True,False,False,2018-12-28,Mid Income Salaried
+CUST000057,Ekansh Balay,39,M,Bhopal,2,Business Owner,15-25L,51,740,6,True,False,False,2022-04-11,HNI
+CUST000058,Ekavir Varkey,40,M,Mumbai,1,Banker,6-10L,173,704,7,True,False,False,2012-04-03,Mid Income Salaried
+CUST000059,Arya Sunder,32,M,Bhopal,2,Government Employee,6-10L,173,768,6,True,False,False,2012-04-03,Mid Income Salaried
+CUST000060,Kevin Solanki,30,M,Kolkata,1,Designer,6-10L,100,770,5,True,False,False,2018-04-02,Mid Income Salaried
+CUST000061,Urvashi Ray,40,F,Ahmedabad,2,Government Employee,3-6L,113,741,7,True,False,False,2017-03-08,Mass Market
+CUST000062,Girindra Chatterjee,40,M,Kochi,2,Government Employee,6-10L,133,745,7,True,False,False,2015-07-17,Mid Income Salaried
+CUST000063,Irya Sampath,47,M,Hyderabad,1,Teacher,3-6L,172,697,8,True,False,False,2012-05-03,Mass Market
+CUST000064,Unni Bhagat,32,F,Coimbatore,2,Government Employee,3-6L,53,631,9,True,False,False,2022-02-10,Mass Market
+CUST000065,Darsh Rau,47,F,Nagpur,2,Government Employee,6-10L,164,668,6,True,False,False,2012-12-29,Mid Income Salaried
+CUST000066,Ikbal Kothari,40,M,Surat,2,Designer,3-6L,170,734,8,False,False,False,2012-07-02,Mass Market
+CUST000067,Ranveer Yadav,44,M,Chennai,1,Government Employee,3-6L,135,647,8,True,False,False,2015-05-18,Mass Market
+CUST000068,Logan Sami,32,F,Lucknow,2,Consultant,3-6L,121,749,9,False,False,False,2016-07-11,Mass Market
+CUST000069,Arya Shere,23,F,Indore,2,Software Engineer,6-10L,143,798,10,False,False,False,2014-09-20,Mid Income Salaried
+CUST000070,Faqid Savant,35,M,Guwahati,3,Software Engineer,3-6L,66,690,9,True,False,False,2021-01-16,Mass Market
+CUST000071,Chandresh Zachariah,30,M,Kolkata,1,Banker,6-10L,76,738,8,True,False,False,2020-03-22,Mid Income Salaried
+CUST000072,Girik Khalsa,50,F,Chennai,1,Business Owner,3-6L,101,653,5,True,False,False,2018-03-03,Mass Market
+CUST000073,Niharika Sunder,58,M,Bangalore,1,Teacher,6-10L,109,700,9,True,False,False,2017-07-06,Mid Income Salaried
+CUST000074,Tanay Rattan,28,F,Ahmedabad,2,Banker,3-6L,4,696,9,True,False,False,2026-02-19,Mass Market
+CUST000075,Nitesh Raghavan,27,F,Chennai,1,Software Engineer,10-15L,142,759,4,False,False,False,2014-10-20,Mid Income Salaried
+CUST000076,Madhavi Lanka,32,M,Kolkata,1,Teacher,6-10L,102,676,9,True,False,False,2018-02-01,Mid Income Salaried
+CUST000077,Bhavika Sampath,35,M,Chennai,1,Doctor,15-25L,162,786,5,True,False,False,2013-02-27,HNI
+CUST000078,Mohammed Gupta,49,F,Bangalore,1,Government Employee,10-15L,37,726,4,True,False,False,2023-06-05,Mid Income Salaried
+CUST000079,Teerth Bhardwaj,48,F,Mumbai,1,Consultant,6-10L,89,678,7,True,False,False,2019-02-26,Mid Income Salaried
+CUST000080,Dipta Bhandari,33,F,Mumbai,1,Software Engineer,10-15L,123,639,7,True,True,True,2016-05-12,Mid Income Salaried
+CUST000081,Vansha Thakkar,47,M,Ahmedabad,2,Banker,6-10L,169,736,7,True,False,False,2012-08-01,Mid Income Salaried
+CUST000082,Dakshesh Trivedi,44,M,Mumbai,1,Doctor,10-15L,64,778,7,True,False,False,2021-03-17,Mid Income Salaried
+CUST000083,Quincy Biswas,42,M,Delhi,1,Consultant,6-10L,97,738,8,True,False,False,2018-07-01,Mid Income Salaried
+CUST000084,Wahab Raval,36,F,Lucknow,2,Consultant,25L+,30,866,9,True,False,False,2024-01-01,HNI
+CUST000085,Yatin Baral,34,M,Lucknow,2,Banker,15-25L,53,838,9,True,False,False,2022-02-10,HNI
+CUST000086,Oni Virk,29,M,Chennai,1,Government Employee,10-15L,80,700,8,True,False,False,2019-11-23,Mid Income Salaried
+CUST000087,Advika Jayaraman,32,M,Kolkata,1,Doctor,6-10L,172,699,5,True,False,False,2012-05-03,Mid Income Salaried
+CUST000088,William Lanka,42,F,Kochi,2,Banker,10-15L,30,751,7,False,False,True,2024-01-01,Mid Income Salaried
+CUST000089,Karan Mital,30,F,Mumbai,1,Business Owner,6-10L,136,666,5,True,False,False,2015-04-18,Mid Income Salaried
+CUST000090,Diya Bora,44,M,Bangalore,1,Business Owner,6-10L,154,796,8,True,False,False,2013-10-25,Mid Income Salaried
+CUST000091,Tara Chaudhry,32,F,Mumbai,1,Doctor,15-25L,65,786,6,True,False,False,2021-02-15,HNI
+CUST000092,Tanay Toor,45,F,Bangalore,1,Software Engineer,6-10L,86,737,4,True,False,False,2019-05-27,Mid Income Salaried
+CUST000093,Kevin Palla,43,M,Coimbatore,2,Teacher,3-6L,155,765,6,True,False,False,2013-09-25,Mass Market
+CUST000094,Yash Pingle,44,F,Bangalore,1,Teacher,3-6L,107,832,9,True,False,False,2017-09-04,Mass Market
+CUST000095,Nakul Sarma,29,M,Pune,1,Software Engineer,6-10L,7,731,9,True,False,False,2025-11-21,Mid Income Salaried
+CUST000096,Abhiram Mistry,51,F,Surat,2,Business Owner,6-10L,97,765,8,True,False,False,2018-07-01,Mid Income Salaried
+CUST000097,Krish Lalla,49,M,Bangalore,1,Business Owner,10-15L,72,874,6,True,False,False,2020-07-20,Mid Income Salaried
+CUST000098,Hredhaan Dugal,30,F,Kochi,2,Consultant,3-6L,140,783,9,True,False,False,2014-12-19,Mass Market
+CUST000099,Baghyawati Kade,32,M,Mumbai,1,Business Owner,25L+,137,699,8,True,False,False,2015-03-19,HNI
+CUST000100,Samar Lalla,51,F,Mumbai,1,Software Engineer,3-6L,48,720,7,True,False,False,2022-07-10,Mass Market
+CUST000101,Zayan Behl,61,F,Pune,1,Doctor,25L+,144,733,8,True,False,False,2014-08-21,HNI
+CUST000102,Pallavi Malhotra,25,M,Chennai,1,Doctor,15-25L,149,744,7,True,False,False,2014-03-24,HNI
+CUST000103,Aarush Nath,29,M,Ahmedabad,2,Business Owner,3-6L,125,632,8,True,False,False,2016-03-13,Mass Market
+CUST000104,Adweta Edwin,64,F,Mumbai,1,Software Engineer,6-10L,16,620,7,True,False,False,2025-02-24,Mid Income Salaried
+CUST000105,Prisha Andra,40,M,Patna,3,Doctor,25L+,33,662,5,True,False,False,2023-10-03,HNI
+CUST000106,Faqid Dixit,41,F,Surat,2,Government Employee,3-6L,116,657,8,True,False,False,2016-12-08,Mass Market
+CUST000107,Kala Divan,31,M,Bhopal,2,Consultant,6-10L,159,678,9,False,False,False,2013-05-28,Mid Income Salaried
+CUST000108,Joshua Barman,26,M,Nagpur,2,Software Engineer,6-10L,43,761,9,True,False,False,2022-12-07,Mid Income Salaried
+CUST000109,Janya Baral,27,F,Hyderabad,1,Software Engineer,6-10L,155,709,8,True,False,False,2013-09-25,Mid Income Salaried
+CUST000110,Shivansh Krish,64,M,Pune,1,Teacher,3-6L,62,733,8,True,False,False,2021-05-16,Mass Market
+CUST000111,Irya Ray,43,M,Kolkata,1,Business Owner,3-6L,60,686,4,False,False,False,2021-07-15,Mass Market
+CUST000112,Warjas Gaba,32,F,Pune,1,Consultant,3-6L,81,690,7,True,False,False,2019-10-24,Mass Market
+CUST000113,Nitara Bakshi,29,F,Delhi,1,Business Owner,3-6L,179,758,7,True,False,False,2011-10-06,Mass Market
+CUST000114,Gaurangi Sabharwal,49,M,Delhi,1,Teacher,3-6L,13,795,8,True,False,False,2025-05-25,Mass Market
+CUST000115,Amara Dutta,30,F,Bangalore,1,Software Engineer,3-6L,175,699,9,True,True,True,2012-02-03,Mass Market
+CUST000116,Lavanya Barad,47,F,Pune,1,Government Employee,3-6L,47,731,10,True,False,False,2022-08-09,Mass Market
+CUST000117,Tristan Iyengar,35,F,Guwahati,3,Software Engineer,25L+,114,863,4,False,False,False,2017-02-06,HNI
+CUST000118,Inaya Mody,44,F,Chennai,1,Teacher,3-6L,29,719,6,True,False,False,2024-01-31,Mass Market
+CUST000119,Udant Bajwa,37,F,Pune,1,Doctor,10-15L,143,675,7,True,False,False,2014-09-20,Mid Income Salaried
+CUST000120,Mohini Narasimhan,38,F,Mumbai,1,Doctor,25L+,106,709,9,True,True,True,2017-10-04,HNI
+CUST000121,Ekaraj Mallick,51,F,Bangalore,1,Banker,3-6L,135,726,9,True,False,False,2015-05-18,Mass Market
+CUST000122,Yashodhara Ratta,39,F,Kochi,2,Teacher,3-6L,143,746,8,False,False,False,2014-09-20,Mass Market
+CUST000123,Ayaan D’Alia,32,F,Hyderabad,1,Business Owner,3-6L,164,718,8,True,False,False,2012-12-29,Mass Market
+CUST000124,Pranav Lanka,45,M,Chennai,1,Government Employee,3-6L,107,626,8,True,False,False,2017-09-04,Mass Market
+CUST000125,Ikbal Saraf,28,F,Mumbai,1,Business Owner,15-25L,168,657,9,True,False,False,2012-08-31,HNI
+CUST000126,Dipta Sarin,31,M,Jaipur,2,Government Employee,10-15L,123,710,9,True,False,False,2016-05-12,Mid Income Salaried
+CUST000127,Lekha Gupta,32,F,Mumbai,1,Designer,10-15L,37,709,9,True,False,False,2023-06-05,Mid Income Salaried
+CUST000128,Chaitanya Sarin,31,F,Jaipur,2,Teacher,15-25L,132,716,9,True,False,True,2015-08-16,HNI
+CUST000129,Zinal Yohannan,24,F,Ahmedabad,2,Designer,6-10L,171,708,9,True,False,False,2012-06-02,Mid Income Salaried
+CUST000130,Januja Sankar,53,M,Hyderabad,1,Banker,3-6L,142,724,8,True,False,False,2014-10-20,Mass Market
+CUST000131,Ganga Murthy,35,F,Hyderabad,1,Software Engineer,6-10L,62,778,3,True,False,False,2021-05-16,Mid Income Salaried
+CUST000132,Charita Tripathi,59,F,Hyderabad,1,Consultant,25L+,169,714,8,True,True,True,2012-08-01,HNI
+CUST000133,Nilima Narain,46,M,Hyderabad,1,Software Engineer,15-25L,115,801,8,True,False,False,2017-01-07,HNI
+CUST000134,Chakrika Datta,27,F,Guwahati,3,Doctor,15-25L,42,724,9,True,False,False,2023-01-06,HNI
+CUST000135,Osha Raghavan,41,F,Delhi,1,Government Employee,6-10L,87,786,8,True,False,False,2019-04-27,Mid Income Salaried
+CUST000136,Charvi Ravi,22,M,Delhi,1,Consultant,3-6L,20,776,6,True,False,False,2024-10-27,Mass Market
+CUST000137,Daksha Mangat,63,M,Kolkata,1,Designer,6-10L,28,802,5,True,False,False,2024-03-01,Mid Income Salaried
+CUST000138,Qushi Nagy,45,M,Mumbai,1,Software Engineer,6-10L,17,766,4,True,False,False,2025-01-25,Mid Income Salaried
+CUST000139,Riya Sathe,34,F,Nagpur,2,Banker,6-10L,177,758,9,True,False,False,2011-12-05,Mid Income Salaried
+CUST000140,Yasti Solanki,25,F,Coimbatore,2,Banker,6-10L,152,714,9,True,False,False,2013-12-24,Mid Income Salaried
+CUST000141,Frado Mander,49,F,Indore,2,Designer,6-10L,122,736,7,True,False,False,2016-06-11,Mid Income Salaried
+CUST000142,Girik Keer,40,F,Bangalore,1,Banker,25L+,79,846,7,True,False,False,2019-12-23,HNI
+CUST000143,Umang Issac,47,F,Delhi,1,Consultant,25L+,126,678,6,True,False,False,2016-02-12,HNI
+CUST000144,Aryan Batra,41,M,Lucknow,2,Teacher,3-6L,171,701,9,True,False,False,2012-06-02,Mass Market
+CUST000145,Vaishnavi Bora,39,M,Delhi,1,Business Owner,10-15L,76,732,8,True,False,False,2020-03-22,Mid Income Salaried
+CUST000146,Oeshi Hayer,25,M,Pune,1,Government Employee,6-10L,171,768,4,True,False,False,2012-06-02,Mid Income Salaried
+CUST000147,Warda Ratta,29,F,Hyderabad,1,Government Employee,10-15L,11,666,8,True,False,False,2025-07-24,Mid Income Salaried
+CUST000148,Manbir Ahluwalia,39,F,Ahmedabad,2,Software Engineer,10-15L,47,715,6,True,False,True,2022-08-09,Mid Income Salaried
+CUST000149,Pavani Kanda,46,F,Pune,1,Designer,6-10L,72,714,8,True,False,False,2020-07-20,Mid Income Salaried
+CUST000150,Zarna Shetty,28,M,Chennai,1,Software Engineer,10-15L,89,576,8,True,False,False,2019-02-26,Mid Income Salaried
+CUST000151,Zaid Dara,57,F,Jaipur,2,Doctor,25L+,145,706,3,True,False,False,2014-07-22,HNI
+CUST000152,Kiaan Shetty,59,F,Chennai,1,Banker,3-6L,97,737,4,True,False,False,2018-07-01,Mass Market
+CUST000153,Saanvi Thaman,28,F,Lucknow,2,Banker,10-15L,123,710,6,True,False,False,2016-05-12,Mid Income Salaried
+CUST000154,Sanaya Dutt,44,F,Ranchi,3,Banker,6-10L,165,812,9,False,False,False,2012-11-29,Mid Income Salaried
+CUST000155,Shivani Lad,31,M,Mumbai,1,Government Employee,3-6L,12,641,6,False,False,False,2025-06-24,Mass Market
+CUST000156,Aradhana Verma,46,F,Visakhapatnam,2,Business Owner,3-6L,119,666,9,True,False,False,2016-09-09,Mass Market
+CUST000157,William Maharaj,30,F,Nagpur,2,Consultant,10-15L,42,550,6,True,False,False,2023-01-06,Mid Income Salaried
+CUST000158,Faras Mangal,42,F,Indore,2,Teacher,3-6L,97,689,8,True,False,False,2018-07-01,Mass Market
+CUST000159,Anita Nayak,45,M,Bangalore,1,Business Owner,25L+,97,694,9,False,False,False,2018-07-01,HNI
+CUST000160,Faris Devi,39,M,Lucknow,2,Government Employee,3-6L,34,687,8,True,False,False,2023-09-03,Mass Market
+CUST000161,Vihaan Rajagopal,30,M,Lucknow,2,Software Engineer,10-15L,65,844,4,True,False,False,2021-02-15,Mid Income Salaried
+CUST000162,Tanish Bhatt,55,M,Nagpur,2,Business Owner,3-6L,62,817,8,True,False,False,2021-05-16,Mass Market
+CUST000163,Nikita Narayanan,31,M,Hyderabad,1,Software Engineer,15-25L,40,725,7,True,False,False,2023-03-07,HNI
+CUST000164,Ojasvi Bhatia,31,F,Kochi,2,Banker,3-6L,94,741,8,True,True,True,2018-09-29,Mass Market
+CUST000165,Osha Ramachandran,55,F,Hyderabad,1,Consultant,3-6L,110,821,8,True,False,False,2017-06-06,Mass Market
+CUST000166,Lajita Sood,33,M,Bangalore,1,Teacher,6-10L,30,741,5,True,False,False,2024-01-01,Mid Income Salaried
+CUST000167,Indira Misra,46,F,Pune,1,Teacher,3-6L,167,667,7,True,False,False,2012-09-30,Mass Market
+CUST000168,Oni Yohannan,55,M,Mumbai,1,Banker,6-10L,128,663,9,True,False,False,2015-12-14,Mid Income Salaried
+CUST000169,Vinaya Kanda,21,F,Pune,1,Teacher,3-6L,162,719,8,True,False,False,2013-02-27,Mass Market
+CUST000170,Rajata Sunder,55,M,Pune,1,Consultant,6-10L,113,769,8,True,False,False,2017-03-08,Mid Income Salaried
+CUST000171,Lopa Nayar,28,F,Hyderabad,1,Banker,6-10L,61,868,7,True,False,False,2021-06-15,Mid Income Salaried
+CUST000172,Noah Sibal,50,F,Bangalore,1,Banker,6-10L,83,724,7,True,False,False,2019-08-25,Mid Income Salaried
+CUST000173,Avi Ramesh,20,F,Bangalore,1,Software Engineer,3-6L,24,670,8,True,False,False,2024-06-29,Mass Market
+CUST000174,Fiyaz Sangha,56,F,Mumbai,1,Business Owner,6-10L,153,643,8,True,False,False,2013-11-24,Mid Income Salaried
+CUST000175,Triya Gopal,29,F,Pune,1,Doctor,15-25L,111,756,9,False,False,False,2017-05-07,HNI
+CUST000176,Abha Raghavan,29,M,Pune,1,Designer,6-10L,57,605,8,True,False,False,2021-10-13,Mid Income Salaried
+CUST000177,Siddharth Sha,50,F,Patna,3,Software Engineer,10-15L,97,777,9,True,False,False,2018-07-01,Mid Income Salaried
+CUST000178,Geetika Raghavan,54,F,Hyderabad,1,Doctor,25L+,162,773,6,True,False,False,2013-02-27,HNI
+CUST000179,Oviya Krishnan,54,M,Bangalore,1,Business Owner,3-6L,82,791,6,True,False,False,2019-09-24,Mass Market
+CUST000180,Upma Bahl,37,M,Bangalore,1,Consultant,6-10L,20,729,8,True,False,False,2024-10-27,Mid Income Salaried
+CUST000181,Inaya Kapur,57,F,Mumbai,1,Teacher,3-6L,110,757,7,True,False,False,2017-06-06,Mass Market
+CUST000182,Banjeet Balasubramanian,60,M,Delhi,1,Software Engineer,6-10L,16,755,9,True,False,True,2025-02-24,Mid Income Salaried
+CUST000183,Ryan Bahri,55,M,Mumbai,1,Software Engineer,6-10L,111,721,5,True,False,False,2017-05-07,Mid Income Salaried
+CUST000184,William Date,33,F,Ahmedabad,2,Government Employee,3-6L,113,840,8,True,False,False,2017-03-08,Mass Market
+CUST000185,Ishwar Kamdar,48,M,Hyderabad,1,Business Owner,6-10L,14,697,9,True,False,False,2025-04-25,Mid Income Salaried
+CUST000186,Aahana Pillay,48,M,Nagpur,2,Business Owner,6-10L,57,810,9,True,False,False,2021-10-13,Mid Income Salaried
+CUST000187,Ishwar Gade,42,M,Hyderabad,1,Banker,6-10L,113,592,4,True,False,False,2017-03-08,Mid Income Salaried
+CUST000188,Hritik Bal,34,M,Ahmedabad,2,Software Engineer,6-10L,174,837,6,True,False,False,2012-03-04,Mid Income Salaried
+CUST000189,Keya Ranganathan,41,F,Surat,2,Teacher,3-6L,22,815,7,True,False,False,2024-08-28,Mass Market
+CUST000190,Faqid Kibe,30,F,Lucknow,2,Government Employee,3-6L,8,722,7,True,False,True,2025-10-22,Mass Market
+CUST000191,Charvi Dara,55,M,Bangalore,1,Teacher,3-6L,30,756,7,True,False,False,2024-01-01,Mass Market
+CUST000192,Idika Walia,27,M,Bangalore,1,Business Owner,15-25L,89,756,8,True,False,False,2019-02-26,HNI
+CUST000193,Kamala Biswas,31,M,Lucknow,2,Doctor,6-10L,92,678,9,True,False,False,2018-11-28,Mid Income Salaried
+CUST000194,Advik Salvi,55,M,Delhi,1,Doctor,3-6L,68,756,9,True,False,False,2020-11-17,Mass Market
+CUST000195,Hitesh Sant,27,F,Mumbai,1,Business Owner,25L+,163,667,9,True,False,False,2013-01-28,HNI
+CUST000196,Tripti Dua,29,M,Hyderabad,1,Banker,6-10L,162,730,9,True,False,False,2013-02-27,Mid Income Salaried
+CUST000197,Patrick Vig,41,F,Chennai,1,Teacher,3-6L,116,816,8,True,False,False,2016-12-08,Mass Market
+CUST000198,Veda Shroff,58,F,Kolkata,1,Government Employee,3-6L,121,783,9,True,False,False,2016-07-11,Mass Market
+CUST000199,Amrita Naidu,33,M,Lucknow,2,Software Engineer,10-15L,26,674,7,True,False,False,2024-04-30,Mid Income Salaried
+CUST000200,Gabriel Mallick,27,M,Ahmedabad,2,Consultant,15-25L,149,697,10,True,False,False,2014-03-24,HNI
+CUST000201,Yagnesh Shetty,44,M,Indore,2,Banker,6-10L,90,678,8,True,False,False,2019-01-27,Mid Income Salaried
+CUST000202,Gayathri Balakrishnan,45,F,Kolkata,1,Doctor,25L+,137,768,9,True,False,False,2015-03-19,HNI
+CUST000203,Ekta Gopal,50,F,Jaipur,2,Banker,6-10L,89,655,9,True,False,False,2019-02-26,Mid Income Salaried
+CUST000204,Simon Pant,32,M,Pune,1,Designer,6-10L,145,743,9,True,False,False,2014-07-22,Mid Income Salaried
+CUST000205,Harini Mammen,32,F,Coimbatore,2,Business Owner,3-6L,172,769,6,False,False,False,2012-05-03,Mass Market
+CUST000206,Advaith Varughese,25,F,Mumbai,1,Banker,6-10L,24,714,7,True,False,False,2024-06-29,Mid Income Salaried
+CUST000207,Frederick Khurana,33,F,Nagpur,2,Government Employee,10-15L,178,786,8,True,False,False,2011-11-05,Mid Income Salaried
+CUST000208,Vrinda Khosla,43,M,Mumbai,1,Government Employee,6-10L,49,745,5,True,False,False,2022-06-10,Mid Income Salaried
+CUST000209,Vritti Sem,32,M,Delhi,1,Doctor,25L+,42,706,6,True,False,False,2023-01-06,HNI
+CUST000210,Girik Menon,37,M,Chennai,1,Software Engineer,15-25L,161,656,9,True,False,False,2013-03-29,HNI
+CUST000211,Nidhi Kohli,47,F,Bhopal,2,Software Engineer,10-15L,14,830,8,True,False,False,2025-04-25,Mid Income Salaried
+CUST000212,Jyoti Solanki,48,F,Lucknow,2,Business Owner,10-15L,117,670,5,True,False,False,2016-11-08,Mid Income Salaried
+CUST000213,Pavani Narayanan,29,F,Patna,3,Banker,6-10L,149,743,7,True,False,False,2014-03-24,Mid Income Salaried
+CUST000214,Sudiksha Madan,60,F,Surat,2,Business Owner,6-10L,44,715,9,True,False,False,2022-11-07,Mid Income Salaried
+CUST000215,Zayan Kashyap,46,M,Indore,2,Consultant,10-15L,98,652,6,False,False,False,2018-06-01,Mid Income Salaried
+CUST000216,Reyansh Mutti,46,F,Nagpur,2,Doctor,3-6L,44,680,7,True,False,True,2022-11-07,Mass Market
+CUST000217,Qasim Handa,26,F,Chennai,1,Business Owner,25L+,59,810,9,False,False,False,2021-08-14,HNI
+CUST000218,Veda Malhotra,26,M,Vadodara,2,Banker,6-10L,98,733,8,True,False,False,2018-06-01,Mid Income Salaried
+CUST000219,Harish Hari,57,F,Kochi,2,Software Engineer,6-10L,28,713,8,True,False,False,2024-03-01,Mid Income Salaried
+CUST000220,Utkarsh Patel,40,M,Mumbai,1,Teacher,6-10L,38,740,5,True,True,True,2023-05-06,Mid Income Salaried
+CUST000221,Chasmum Atwal,27,F,Coimbatore,2,Government Employee,3-6L,41,711,9,False,False,False,2023-02-05,Mass Market
+CUST000222,Anusha Bath,36,F,Vadodara,2,Software Engineer,10-15L,63,900,8,True,False,False,2021-04-16,Mid Income Salaried
+CUST000223,Brinda Date,37,M,Bhopal,2,Designer,3-6L,130,739,7,True,False,False,2015-10-15,Mass Market
+CUST000224,Harshil Arora,57,M,Visakhapatnam,2,Teacher,3-6L,3,695,7,True,False,False,2026-03-21,Mass Market
+CUST000225,Upasna Srinivas,31,M,Surat,2,Business Owner,6-10L,95,835,6,False,False,False,2018-08-30,Mid Income Salaried
+CUST000226,Harini Gour,63,M,Hyderabad,1,Business Owner,15-25L,14,600,7,False,False,False,2025-04-25,HNI
+CUST000227,Zayyan Sridhar,25,F,Chennai,1,Banker,10-15L,91,726,9,True,False,False,2018-12-28,Mid Income Salaried
+CUST000228,Dhruv Rattan,32,F,Chennai,1,Government Employee,3-6L,142,850,6,True,False,False,2014-10-20,Mass Market
+CUST000229,Ethan Bera,43,M,Chennai,1,Government Employee,6-10L,37,712,6,True,False,False,2023-06-05,Mid Income Salaried
+CUST000230,Manthan Modi,31,F,Mumbai,1,Teacher,3-6L,54,607,9,True,False,False,2022-01-11,Mass Market
+CUST000231,Yuvraj Dani,24,M,Surat,2,Banker,6-10L,12,694,9,True,False,False,2025-06-24,Mid Income Salaried
+CUST000232,Upkaar Virk,41,F,Mumbai,1,Software Engineer,3-6L,97,815,6,False,False,False,2018-07-01,Mass Market
+CUST000233,Shravya Savant,45,F,Delhi,1,Doctor,25L+,130,744,7,True,False,False,2015-10-15,HNI
+CUST000234,Pushti Mody,39,F,Ahmedabad,2,Business Owner,10-15L,23,665,6,True,False,False,2024-07-29,Mid Income Salaried
+CUST000235,Hardik Johal,45,F,Hyderabad,1,Banker,3-6L,86,675,10,True,False,False,2019-05-27,Mass Market
+CUST000236,Aishani Bumb,59,F,Kolkata,1,Government Employee,10-15L,92,684,7,True,False,False,2018-11-28,Mid Income Salaried
+CUST000237,Wriddhish Ghose,24,M,Bangalore,1,Teacher,3-6L,17,743,8,True,False,False,2025-01-25,Mass Market
+CUST000238,Naksh Agate,35,F,Delhi,1,Teacher,3-6L,158,848,8,True,False,False,2013-06-27,Mass Market
+CUST000239,Shravya Singhal,28,F,Visakhapatnam,2,Government Employee,3-6L,148,788,8,True,False,False,2014-04-23,Mass Market
+CUST000240,Bachittar Kata,29,F,Mumbai,1,Software Engineer,6-10L,22,750,6,True,False,False,2024-08-28,Mid Income Salaried
+CUST000241,Barkha Setty,57,F,Delhi,1,Teacher,3-6L,32,633,7,True,False,False,2023-11-02,Mass Market
+CUST000242,Vivaan Lalla,49,F,Visakhapatnam,2,Government Employee,3-6L,69,634,8,True,False,False,2020-10-18,Mass Market
+CUST000243,Pavani Contractor,39,M,Lucknow,2,Government Employee,3-6L,21,755,7,True,False,False,2024-09-27,Mass Market
+CUST000244,Manthan Lata,38,M,Bangalore,1,Banker,6-10L,19,678,7,True,False,False,2024-11-26,Mid Income Salaried
+CUST000245,Ekbal Bhasin,44,M,Bhopal,2,Doctor,10-15L,133,731,9,True,False,False,2015-07-17,Mid Income Salaried
+CUST000246,Damyanti Mani,58,M,Chennai,1,Doctor,10-15L,9,740,9,True,False,False,2025-09-22,Mid Income Salaried
+CUST000247,Jeet Sidhu,34,M,Ahmedabad,2,Designer,3-6L,104,646,9,True,False,False,2017-12-03,Mass Market
+CUST000248,Neha Magar,51,F,Guwahati,3,Business Owner,25L+,167,653,7,True,False,False,2012-09-30,HNI
+CUST000249,Raksha Buch,41,F,Delhi,1,Doctor,15-25L,144,714,8,True,False,False,2014-08-21,HNI
+CUST000250,Rachana Naidu,44,M,Mumbai,1,Software Engineer,15-25L,17,753,9,True,False,False,2025-01-25,HNI
+CUST000251,Atharv Chand,56,F,Delhi,1,Software Engineer,15-25L,60,789,6,False,False,False,2021-07-15,HNI
+CUST000252,Ansh Luthra,54,M,Ahmedabad,2,Government Employee,3-6L,165,759,7,True,False,False,2012-11-29,Mass Market
+CUST000253,Parth Singhal,51,F,Lucknow,2,Software Engineer,6-10L,154,725,8,True,False,False,2013-10-25,Mid Income Salaried
+CUST000254,Arunima Golla,23,F,Hyderabad,1,Government Employee,3-6L,10,671,8,True,False,False,2025-08-23,Mass Market
+CUST000255,Vyanjana Chand,35,F,Indore,2,Software Engineer,10-15L,109,650,9,True,False,False,2017-07-06,Mid Income Salaried
+CUST000256,Ijaya Rege,40,M,Indore,2,Designer,6-10L,178,687,7,True,False,False,2011-11-05,Mid Income Salaried
+CUST000257,Ekani Cheema,61,F,Pune,1,Government Employee,6-10L,126,747,5,True,False,False,2016-02-12,Mid Income Salaried
+CUST000258,Forum Sabharwal,30,M,Indore,2,Designer,10-15L,91,742,8,True,False,False,2018-12-28,Mid Income Salaried
+CUST000259,Bhavya Rattan,31,M,Ahmedabad,2,Consultant,3-6L,34,626,8,True,False,False,2023-09-03,Mass Market
+CUST000260,Suhani Chakrabarti,38,M,Bhuvaneshwar,3,Software Engineer,15-25L,160,669,8,True,False,False,2013-04-28,HNI
+CUST000261,Zayyan Naik,29,F,Chennai,1,Software Engineer,15-25L,83,798,6,True,False,False,2019-08-25,HNI
+CUST000262,Netra Varkey,63,F,Mumbai,1,Software Engineer,15-25L,130,725,7,True,False,False,2015-10-15,HNI
+CUST000263,Turvi Sachdev,31,F,Delhi,1,Teacher,3-6L,93,628,5,True,False,False,2018-10-29,Mass Market
+CUST000264,Raghav Vasa,28,F,Bangalore,1,Banker,6-10L,30,900,8,True,False,False,2024-01-01,Mid Income Salaried
+CUST000265,Wishi Sathe,60,F,Vadodara,2,Teacher,3-6L,105,718,3,True,False,False,2017-11-03,Mass Market
+CUST000266,Samar Loke,35,M,Bangalore,1,Banker,6-10L,118,745,7,True,False,False,2016-10-09,Mid Income Salaried
+CUST000267,Bhavna Sarma,27,F,Delhi,1,Business Owner,25L+,103,746,7,True,False,False,2018-01-02,HNI
+CUST000268,Jairaj Balakrishnan,34,M,Bangalore,1,Banker,3-6L,133,750,9,True,True,True,2015-07-17,Mass Market
+CUST000269,Nathan Mukhopadhyay,26,M,Visakhapatnam,2,Government Employee,10-15L,135,673,8,True,False,False,2015-05-18,Mid Income Salaried
+CUST000270,Nikita Chander,29,F,Guwahati,3,Doctor,15-25L,84,858,9,True,False,False,2019-07-26,HNI
+CUST000271,Ishaan Shenoy,25,F,Bangalore,1,Banker,3-6L,133,785,7,True,False,False,2015-07-17,Mass Market
+CUST000272,Mitesh Tara,31,M,Visakhapatnam,2,Teacher,6-10L,175,773,9,False,False,False,2012-02-03,Mid Income Salaried
+CUST000273,Yashodhara Mahajan,35,F,Jaipur,2,Teacher,3-6L,170,757,8,True,False,False,2012-07-02,Mass Market
+CUST000274,Vasudha Sodhi,40,M,Chennai,1,Business Owner,6-10L,161,655,7,True,False,False,2013-03-29,Mid Income Salaried
+CUST000275,Tanmayi Dhillon,45,M,Mumbai,1,Business Owner,15-25L,31,803,7,True,False,False,2023-12-02,HNI
+CUST000276,Rayaan Trivedi,41,M,Chennai,1,Government Employee,6-10L,108,719,8,True,False,False,2017-08-05,Mid Income Salaried
+CUST000277,Ekaraj Majumdar,29,F,Kolkata,1,Designer,6-10L,146,738,7,False,False,False,2014-06-22,Mid Income Salaried
+CUST000278,Harini Tripathi,40,F,Kolkata,1,Doctor,25L+,120,613,7,True,False,False,2016-08-10,HNI
+CUST000279,Aarnav Mandal,55,F,Ahmedabad,2,Designer,3-6L,66,587,9,True,False,False,2021-01-16,Mass Market
+CUST000280,Vrishti Dixit,44,F,Bangalore,1,Software Engineer,10-15L,179,778,8,True,False,False,2011-10-06,Mid Income Salaried
+CUST000281,Veda Pai,28,F,Chennai,1,Software Engineer,3-6L,176,667,9,True,False,False,2012-01-04,Mass Market
+CUST000282,Krishna Shah,25,F,Ahmedabad,2,Government Employee,3-6L,76,591,4,True,False,False,2020-03-22,Mass Market
+CUST000283,Ranbir Khare,28,M,Delhi,1,Teacher,3-6L,140,814,9,False,False,False,2014-12-19,Mass Market
+CUST000284,Vivaan Roy,23,M,Jaipur,2,Doctor,10-15L,153,900,7,True,False,False,2013-11-24,Mid Income Salaried
+CUST000285,Eesha Solanki,51,M,Ahmedabad,2,Software Engineer,3-6L,108,835,8,True,False,False,2017-08-05,Mass Market
+CUST000286,Libni Doshi,41,F,Delhi,1,Consultant,25L+,43,703,5,True,False,False,2022-12-07,HNI
+CUST000287,Balhaar Date,25,M,Hyderabad,1,Business Owner,6-10L,76,721,7,True,True,True,2020-03-22,Mid Income Salaried
+CUST000288,Harish Sarraf,56,M,Bangalore,1,Teacher,3-6L,12,778,8,True,False,False,2025-06-24,Mass Market
+CUST000289,Tanmayi Aurora,43,M,Lucknow,2,Government Employee,10-15L,50,793,8,True,True,True,2022-05-11,Mid Income Salaried
+CUST000290,Nimrat Dubey,30,M,Bangalore,1,Teacher,3-6L,167,698,8,True,False,False,2012-09-30,Mass Market
+CUST000291,Upasna Lanka,62,F,Kolkata,1,Doctor,6-10L,52,722,9,True,False,False,2022-03-12,Mid Income Salaried
+CUST000292,Mitali Buch,34,M,Delhi,1,Teacher,3-6L,89,740,7,True,False,False,2019-02-26,Mass Market
+CUST000293,Lajita Nadig,64,M,Vadodara,2,Software Engineer,10-15L,134,791,7,True,False,False,2015-06-17,Mid Income Salaried
+CUST000294,Balendra Biswas,40,F,Chennai,1,Software Engineer,6-10L,66,711,6,True,False,False,2021-01-16,Mid Income Salaried
+CUST000295,Bhavna Karan,61,M,Hyderabad,1,Software Engineer,3-6L,149,712,8,True,False,False,2014-03-24,Mass Market
+CUST000296,Radha Chaudhari,52,F,Kochi,2,Teacher,10-15L,122,810,9,True,False,False,2016-06-11,Mid Income Salaried
+CUST000297,Sachi Ganesan,61,M,Pune,1,Banker,10-15L,78,799,6,True,False,False,2020-01-22,Mid Income Salaried
+CUST000298,Ayush Batra,62,F,Hyderabad,1,Teacher,3-6L,158,751,8,True,False,False,2013-06-27,Mass Market
+CUST000299,Daksh Memon,53,M,Pune,1,Teacher,10-15L,58,832,8,True,False,False,2021-09-13,Mid Income Salaried
+CUST000300,Kavya Sankar,44,M,Bhopal,2,Software Engineer,6-10L,95,695,8,False,False,False,2018-08-30,Mid Income Salaried
+CUST000301,Yash Wali,48,M,Kochi,2,Software Engineer,6-10L,45,870,9,True,False,False,2022-10-08,Mid Income Salaried
+CUST000302,Pranit Garde,27,F,Vadodara,2,Doctor,6-10L,133,755,7,True,False,False,2015-07-17,Mid Income Salaried
+CUST000303,Farhan Raja,38,M,Pune,1,Consultant,6-10L,146,900,6,True,False,False,2014-06-22,Mid Income Salaried
+CUST000304,Widisha Dhar,37,F,Chennai,1,Teacher,3-6L,3,642,7,True,True,True,2026-03-21,Mass Market
+CUST000305,Triya Kumar,66,F,Chennai,1,Business Owner,6-10L,18,699,9,False,False,False,2024-12-26,Mid Income Salaried
+CUST000306,Aadhya Andra,45,F,Delhi,1,Business Owner,3-6L,37,747,6,True,False,False,2023-06-05,Mass Market
+CUST000307,Bhavna Dugar,48,M,Delhi,1,Business Owner,3-6L,177,746,10,True,False,False,2011-12-05,Mass Market
+CUST000308,Riya Pai,42,M,Mumbai,1,Business Owner,25L+,103,847,5,True,False,False,2018-01-02,HNI
+CUST000309,Panini Krishna,35,M,Delhi,1,Government Employee,25L+,121,677,8,True,False,False,2016-07-11,HNI
+CUST000310,Chasmum Issac,30,M,Jaipur,2,Software Engineer,6-10L,42,779,7,True,False,False,2023-01-06,Mid Income Salaried
+CUST000311,Vasudha Chhabra,34,M,Chennai,1,Software Engineer,15-25L,110,796,9,True,False,False,2017-06-06,HNI
+CUST000312,Lakshmi Parmer,34,M,Kolkata,1,Teacher,3-6L,28,766,8,True,False,False,2024-03-01,Mass Market
+CUST000313,Chakrika Bains,28,M,Delhi,1,Teacher,10-15L,105,658,7,True,False,False,2017-11-03,Mid Income Salaried
+CUST000314,Anvi Anand,33,F,Bhopal,2,Software Engineer,6-10L,77,812,9,True,False,False,2020-02-21,Mid Income Salaried
+CUST000315,Watika Mangat,31,M,Pune,1,Teacher,6-10L,175,800,9,True,False,False,2012-02-03,Mid Income Salaried
+CUST000316,Indira Kanda,31,M,Delhi,1,Teacher,3-6L,18,759,9,False,False,False,2024-12-26,Mass Market
+CUST000317,Zashil Devan,43,F,Jaipur,2,Government Employee,6-10L,15,733,8,False,False,False,2025-03-26,Mid Income Salaried
+CUST000318,Balveer More,49,M,Lucknow,2,Doctor,6-10L,79,735,8,True,False,False,2019-12-23,Mid Income Salaried
+CUST000319,Bahadurjit Patla,29,F,Jaipur,2,Teacher,3-6L,39,715,7,False,False,False,2023-04-06,Mass Market
+CUST000320,Gautam Merchant,52,M,Ahmedabad,2,Designer,6-10L,102,762,6,True,False,False,2018-02-01,Mid Income Salaried
+CUST000321,Ojasvi Gill,56,F,Guwahati,3,Business Owner,10-15L,26,757,6,True,False,False,2024-04-30,Mid Income Salaried
+CUST000322,Kevin Zacharia,42,M,Lucknow,2,Government Employee,6-10L,157,695,5,True,False,False,2013-07-27,Mid Income Salaried
+CUST000323,Yachana Mahajan,29,M,Vadodara,2,Software Engineer,3-6L,88,652,7,False,True,True,2019-03-28,Mass Market
+CUST000324,Aarini Subramaniam,28,F,Bangalore,1,Software Engineer,10-15L,125,671,9,True,False,False,2016-03-13,Mid Income Salaried
+CUST000325,Hamsini Contractor,61,F,Delhi,1,Software Engineer,6-10L,75,734,9,True,False,False,2020-04-21,Mid Income Salaried
+CUST000326,Faqid Dhaliwal,41,F,Chennai,1,Teacher,3-6L,130,718,7,True,False,False,2015-10-15,Mass Market
+CUST000327,Mekhala Pau,57,M,Lucknow,2,Software Engineer,15-25L,97,734,7,True,False,False,2018-07-01,HNI
+CUST000328,Megha Atwal,41,M,Kochi,2,Government Employee,3-6L,144,753,7,True,False,False,2014-08-21,Mass Market
+CUST000329,Jatin Sha,55,F,Kolkata,1,Banker,6-10L,100,679,10,True,False,False,2018-04-02,Mid Income Salaried
+CUST000330,Adweta Raj,27,F,Lucknow,2,Business Owner,10-15L,128,873,6,True,False,False,2015-12-14,Mid Income Salaried
+CUST000331,Hritik Kaur,33,M,Mumbai,1,Consultant,3-6L,142,703,9,True,False,True,2014-10-20,Mass Market
+CUST000332,Aryan Narang,23,M,Mumbai,1,Government Employee,3-6L,22,728,7,True,False,False,2024-08-28,Mass Market
+CUST000333,Dev Shetty,40,F,Indore,2,Designer,10-15L,5,751,9,True,False,False,2026-01-20,Mid Income Salaried
+CUST000334,Nilima Dada,50,F,Jaipur,2,Banker,3-6L,139,601,6,True,True,True,2015-01-18,Mass Market
+CUST000335,Chakradev Barad,23,M,Mumbai,1,Business Owner,25L+,7,669,7,True,False,False,2025-11-21,HNI
+CUST000336,Waida D’Alia,52,F,Vadodara,2,Software Engineer,15-25L,137,784,9,True,False,False,2015-03-19,HNI
+CUST000337,Wahab Yogi,32,M,Lucknow,2,Banker,3-6L,104,607,7,True,False,False,2017-12-03,Mass Market
+CUST000338,Lipika Setty,45,F,Bhopal,2,Teacher,3-6L,23,793,8,True,False,False,2024-07-29,Mass Market
+CUST000339,Oni Dubey,28,F,Chennai,1,Banker,10-15L,46,818,5,True,False,False,2022-09-08,Mid Income Salaried
+CUST000340,Hardik Suri,59,F,Delhi,1,Banker,25L+,27,696,5,False,False,False,2024-03-31,HNI
+CUST000341,Ati Bali,27,M,Mumbai,1,Government Employee,3-6L,22,739,8,False,False,False,2024-08-28,Mass Market
+CUST000342,Teerth Sawhney,60,F,Kolkata,1,Banker,25L+,83,793,8,False,False,False,2019-08-25,HNI
+CUST000343,Warinder Patil,58,F,Surat,2,Government Employee,3-6L,147,740,8,True,False,False,2014-05-23,Mass Market
+CUST000344,Jhalak Parmer,45,M,Delhi,1,Software Engineer,10-15L,38,776,8,True,False,False,2023-05-06,Mid Income Salaried
+CUST000345,Mitali Majumdar,43,F,Pune,1,Consultant,6-10L,22,676,9,True,False,False,2024-08-28,Mid Income Salaried
+CUST000346,Jason Sha,44,F,Hyderabad,1,Government Employee,3-6L,72,724,8,True,False,False,2020-07-20,Mass Market
+CUST000347,Simon Bail,58,M,Bangalore,1,Government Employee,3-6L,152,693,8,True,False,False,2013-12-24,Mass Market
+CUST000348,Gauri Kohli,29,F,Delhi,1,Business Owner,3-6L,42,742,3,True,False,False,2023-01-06,Mass Market
+CUST000349,Samesh Biswas,47,F,Patna,3,Government Employee,3-6L,26,795,8,False,False,False,2024-04-30,Mass Market
+CUST000350,Tarak Kaul,32,F,Mumbai,1,Government Employee,3-6L,50,708,6,True,False,False,2022-05-11,Mass Market
+CUST000351,Manbir Agate,37,F,Bhopal,2,Teacher,3-6L,93,637,6,True,False,False,2018-10-29,Mass Market
+CUST000352,Maanav De,30,M,Ahmedabad,2,Government Employee,3-6L,108,650,4,True,False,False,2017-08-05,Mass Market
+CUST000353,Owen Choudhary,47,F,Mumbai,1,Doctor,6-10L,178,746,5,True,False,False,2011-11-05,Mid Income Salaried
+CUST000354,Karan Aurora,34,M,Lucknow,2,Teacher,3-6L,45,840,8,True,False,False,2022-10-08,Mass Market
+CUST000355,Wazir Naik,44,M,Jaipur,2,Consultant,3-6L,66,746,8,True,False,False,2021-01-16,Mass Market
+CUST000356,Owen Lanka,43,F,Nagpur,2,Software Engineer,6-10L,104,695,5,True,False,False,2017-12-03,Mid Income Salaried
+CUST000357,Jonathan Sama,38,M,Nagpur,2,Government Employee,3-6L,169,770,7,True,False,False,2012-08-01,Mass Market
+CUST000358,Devansh Soni,42,F,Delhi,1,Teacher,3-6L,104,704,7,True,False,False,2017-12-03,Mass Market
+CUST000359,Janaki Varghese,38,F,Delhi,1,Government Employee,10-15L,86,750,6,True,False,False,2019-05-27,Mid Income Salaried
+CUST000360,Siya Thakur,36,M,Ahmedabad,2,Consultant,25L+,54,658,9,False,False,False,2022-01-11,HNI
+CUST000361,Caleb Verma,55,M,Lucknow,2,Business Owner,15-25L,56,812,5,True,False,False,2021-11-12,HNI
+CUST000362,Tara Balasubramanian,26,F,Pune,1,Government Employee,6-10L,38,555,7,True,False,False,2023-05-06,Mid Income Salaried
+CUST000363,Varenya Ratti,34,F,Mumbai,1,Designer,3-6L,156,792,8,True,False,False,2013-08-26,Mass Market
+CUST000364,Hritik Swaminathan,35,M,Pune,1,Software Engineer,3-6L,95,690,8,True,False,False,2018-08-30,Mass Market
+CUST000365,Ethan Buch,40,F,Delhi,1,Government Employee,6-10L,93,693,6,True,True,True,2018-10-29,Mid Income Salaried
+CUST000366,Manbir Bhatti,35,M,Mumbai,1,Business Owner,25L+,113,830,7,True,False,False,2017-03-08,HNI
+CUST000367,Anvi Nair,44,M,Hyderabad,1,Government Employee,3-6L,121,696,4,True,False,False,2016-07-11,Mass Market
+CUST000368,Chaitaly Setty,35,M,Delhi,1,Government Employee,3-6L,109,676,9,True,False,False,2017-07-06,Mass Market
+CUST000369,Hardik Contractor,31,M,Delhi,1,Designer,3-6L,119,712,8,True,False,False,2016-09-09,Mass Market
+CUST000370,Qushi Seth,66,M,Nagpur,2,Software Engineer,10-15L,118,747,10,True,True,True,2016-10-09,Mid Income Salaried
+CUST000371,Odika Nori,46,M,Chennai,1,Doctor,15-25L,168,691,7,True,False,False,2012-08-31,HNI
+CUST000372,Mohini Sagar,33,M,Hyderabad,1,Government Employee,3-6L,43,618,4,True,False,False,2022-12-07,Mass Market
+CUST000373,Dhriti Sane,35,M,Indore,2,Business Owner,6-10L,50,698,8,True,False,False,2022-05-11,Mid Income Salaried
+CUST000374,Aadhya Prasad,34,M,Jaipur,2,Banker,6-10L,102,803,6,True,False,False,2018-02-01,Mid Income Salaried
+CUST000375,Urvi Bhavsar,34,M,Mumbai,1,Teacher,3-6L,140,725,9,True,False,False,2014-12-19,Mass Market
+CUST000376,Frederick Chander,31,F,Lucknow,2,Software Engineer,6-10L,128,797,8,False,False,False,2015-12-14,Mid Income Salaried
+CUST000377,Gopal Pradhan,52,F,Hyderabad,1,Government Employee,6-10L,92,703,7,True,False,False,2018-11-28,Mid Income Salaried
+CUST000378,Darpan Narayan,39,M,Mumbai,1,Teacher,3-6L,37,711,7,True,False,False,2023-06-05,Mass Market
+CUST000379,Nirja Pandya,38,F,Nagpur,2,Business Owner,6-10L,133,829,7,True,False,False,2015-07-17,Mid Income Salaried
+CUST000380,Charan Mani,50,M,Coimbatore,2,Business Owner,3-6L,165,708,7,True,False,False,2012-11-29,Mass Market
+CUST000381,Indira Chawla,44,M,Bangalore,1,Software Engineer,3-6L,76,691,5,True,False,False,2020-03-22,Mass Market
+CUST000382,Mohammed Subramaniam,53,F,Chennai,1,Doctor,25L+,127,791,10,True,False,False,2016-01-13,HNI
+CUST000383,Hritik Palla,41,M,Hyderabad,1,Software Engineer,6-10L,109,696,6,True,False,False,2017-07-06,Mid Income Salaried
+CUST000384,Ishwar Mallick,45,F,Raipur,3,Business Owner,3-6L,73,681,8,True,False,False,2020-06-20,Mass Market
+CUST000385,Pushti Bal,29,F,Kolkata,1,Designer,10-15L,129,721,7,True,False,False,2015-11-14,Mid Income Salaried
+CUST000386,Ayush Gole,57,F,Mumbai,1,Doctor,10-15L,96,720,5,True,True,True,2018-07-31,Mid Income Salaried
+CUST000387,Dayamai Nori,42,M,Visakhapatnam,2,Teacher,3-6L,111,737,4,True,False,False,2017-05-07,Mass Market
+CUST000388,Abeer Golla,62,M,Ranchi,3,Business Owner,15-25L,11,856,9,True,False,False,2025-07-24,HNI
+CUST000389,Nandini Boase,31,F,Mumbai,1,Software Engineer,15-25L,33,742,8,True,False,False,2023-10-03,HNI
+CUST000390,Azaan Chand,48,F,Delhi,1,Business Owner,3-6L,38,565,6,True,False,False,2023-05-06,Mass Market
+CUST000391,Krisha Saini,54,F,Jaipur,2,Business Owner,3-6L,140,741,9,True,False,False,2014-12-19,Mass Market
+CUST000392,Harita Dugar,31,F,Pune,1,Government Employee,3-6L,134,722,9,True,False,False,2015-06-17,Mass Market
+CUST000393,Devika Nair,43,M,Pune,1,Software Engineer,25L+,170,723,6,True,False,False,2012-07-02,HNI
+CUST000394,Charles Dugal,42,F,Jaipur,2,Government Employee,10-15L,176,736,7,True,False,False,2012-01-04,Mid Income Salaried
+CUST000395,Chandran Bumb,25,F,Jaipur,2,Teacher,3-6L,22,751,8,True,False,False,2024-08-28,Mass Market
+CUST000396,Saanvi Samra,45,M,Bangalore,1,Business Owner,25L+,86,717,8,True,False,False,2019-05-27,HNI
+CUST000397,Riya Sachdeva,49,F,Pune,1,Banker,6-10L,94,760,8,True,False,False,2018-09-29,Mid Income Salaried
+CUST000398,Tanveer Vala,32,F,Mumbai,1,Consultant,6-10L,85,685,9,True,False,False,2019-06-26,Mid Income Salaried
+CUST000399,Hemani Sani,47,F,Patna,3,Software Engineer,15-25L,15,688,5,True,False,False,2025-03-26,HNI
+CUST000400,Bhanumati Sur,30,F,Mumbai,1,Government Employee,3-6L,43,900,5,True,False,False,2022-12-07,Mass Market
+CUST000401,Chakradev Kannan,24,F,Hyderabad,1,Software Engineer,25L+,36,673,3,True,False,False,2023-07-05,HNI
+CUST000402,Christopher Amble,45,M,Bangalore,1,Software Engineer,10-15L,67,727,9,True,False,False,2020-12-17,Mid Income Salaried
+CUST000403,Charvi Kakar,32,M,Ahmedabad,2,Government Employee,6-10L,81,623,9,True,False,False,2019-10-24,Mid Income Salaried
+CUST000404,Aadhya Mann,26,F,Delhi,1,Business Owner,3-6L,22,728,8,True,False,False,2024-08-28,Mass Market
+CUST000405,Jagdish Amble,57,M,Mumbai,1,Teacher,3-6L,90,659,7,False,False,False,2019-01-27,Mass Market
+CUST000406,Qushi Gill,50,F,Pune,1,Banker,3-6L,101,691,8,True,False,False,2018-03-03,Mass Market
+CUST000407,Lajita Walia,34,M,Nagpur,2,Consultant,15-25L,38,788,9,True,False,False,2023-05-06,HNI
+CUST000408,Xiti Pandya,55,F,Ranchi,3,Business Owner,3-6L,147,751,8,True,False,False,2014-05-23,Mass Market
+CUST000409,Mekhala Basak,32,M,Nagpur,2,Software Engineer,10-15L,41,757,7,True,False,False,2023-02-05,Mid Income Salaried
+CUST000410,Anirudh Sharaf,61,F,Visakhapatnam,2,Software Engineer,15-25L,38,646,8,True,False,False,2023-05-06,HNI
+CUST000411,Dhriti Sanghvi,43,F,Bangalore,1,Business Owner,10-15L,66,839,8,True,False,False,2021-01-16,Mid Income Salaried
+CUST000412,Omisha Mann,38,M,Bangalore,1,Software Engineer,15-25L,171,643,6,True,False,False,2012-06-02,HNI
+CUST000413,Nidhi Bail,35,F,Ahmedabad,2,Teacher,3-6L,16,844,6,True,False,False,2025-02-24,Mass Market
+CUST000414,Onveer Sharma,53,F,Jaipur,2,Teacher,6-10L,6,786,8,False,False,False,2025-12-21,Mid Income Salaried
+CUST000415,Gaurang Sarkar,28,M,Pune,1,Software Engineer,6-10L,47,758,8,False,False,False,2022-08-09,Mid Income Salaried
+CUST000416,Yagnesh Sarin,24,F,Jaipur,2,Banker,3-6L,70,696,4,True,False,False,2020-09-18,Mass Market
+CUST000417,Farhan Randhawa,28,M,Ranchi,3,Teacher,3-6L,131,730,9,True,False,False,2015-09-15,Mass Market
+CUST000418,Harinakshi Kant,50,M,Ahmedabad,2,Teacher,3-6L,23,735,4,False,False,True,2024-07-29,Mass Market
+CUST000419,Om Bose,29,M,Mumbai,1,Designer,3-6L,153,771,8,True,False,False,2013-11-24,Mass Market
+CUST000420,Yashvi Hari,58,F,Nagpur,2,Business Owner,3-6L,114,704,5,True,False,False,2017-02-06,Mass Market
+CUST000421,Indali Divan,40,F,Hyderabad,1,Government Employee,3-6L,38,618,5,True,False,False,2023-05-06,Mass Market
+CUST000422,Harshil Dhingra,29,F,Kolkata,1,Consultant,6-10L,71,826,8,True,True,True,2020-08-19,Mid Income Salaried
+CUST000423,Rudra Ghose,34,F,Indore,2,Consultant,6-10L,70,715,6,True,False,False,2020-09-18,Mid Income Salaried
+CUST000424,Faqid Goel,28,M,Ahmedabad,2,Business Owner,6-10L,148,718,5,True,False,False,2014-04-23,Mid Income Salaried
+CUST000425,Ucchal Sen,30,M,Bangalore,1,Banker,6-10L,32,684,6,True,True,True,2023-11-02,Mid Income Salaried
+CUST000426,Diya Dora,55,M,Mumbai,1,Teacher,3-6L,96,743,8,False,False,False,2018-07-31,Mass Market
+CUST000427,Ekansh Singh,30,F,Delhi,1,Software Engineer,10-15L,170,720,4,True,False,False,2012-07-02,Mid Income Salaried
+CUST000428,Chavvi Maharaj,61,M,Mumbai,1,Software Engineer,10-15L,149,573,9,True,False,False,2014-03-24,Mid Income Salaried
+CUST000429,Indira Tripathi,25,F,Kolkata,1,Consultant,3-6L,135,774,9,False,False,False,2015-05-18,Mass Market
+CUST000430,Dayita Shenoy,60,F,Kolkata,1,Designer,10-15L,82,754,7,True,False,False,2019-09-24,Mid Income Salaried
+CUST000431,Baljiwan Bhandari,53,F,Vadodara,2,Government Employee,3-6L,80,734,8,True,False,False,2019-11-23,Mass Market
+CUST000432,Bhavini Bose,34,M,Chennai,1,Government Employee,10-15L,142,645,7,True,False,False,2014-10-20,Mid Income Salaried
+CUST000433,Yashica Rajagopalan,26,F,Visakhapatnam,2,Business Owner,6-10L,165,726,5,False,True,True,2012-11-29,Mid Income Salaried
+CUST000434,Benjamin Sengupta,56,M,Bangalore,1,Consultant,3-6L,138,625,6,True,False,False,2015-02-17,Mass Market
+CUST000435,Ekanta Soni,31,F,Chennai,1,Government Employee,3-6L,62,691,7,True,False,False,2021-05-16,Mass Market
+CUST000436,David Seshadri,29,M,Jaipur,2,Doctor,6-10L,132,671,9,True,False,False,2015-08-16,Mid Income Salaried
+CUST000437,Hemal Chad,26,F,Ranchi,3,Software Engineer,6-10L,36,775,8,True,False,False,2023-07-05,Mid Income Salaried
+CUST000438,Balveer Kota,41,M,Delhi,1,Teacher,3-6L,72,696,6,True,False,False,2020-07-20,Mass Market
+CUST000439,Reva Viswanathan,41,F,Mumbai,1,Banker,3-6L,118,691,7,True,False,False,2016-10-09,Mass Market
+CUST000440,Januja Pradhan,39,F,Guwahati,3,Software Engineer,6-10L,121,875,10,True,False,False,2016-07-11,Mid Income Salaried
+CUST000441,Lila Rege,63,F,Mumbai,1,Teacher,3-6L,86,769,5,True,False,False,2019-05-27,Mass Market
+CUST000442,Charles Natt,28,M,Coimbatore,2,Software Engineer,6-10L,176,742,8,True,False,False,2012-01-04,Mid Income Salaried
+CUST000443,Forum Chandra,48,M,Delhi,1,Software Engineer,15-25L,145,696,6,True,False,False,2014-07-22,HNI
+CUST000444,Bhanumati Krishnan,28,M,Lucknow,2,Government Employee,3-6L,59,681,8,True,False,False,2021-08-14,Mass Market
+CUST000445,Gauri Bumb,28,F,Lucknow,2,Government Employee,6-10L,22,578,4,False,False,False,2024-08-28,Mid Income Salaried
+CUST000446,Inaya Mukherjee,49,M,Nagpur,2,Designer,3-6L,87,783,7,True,False,False,2019-04-27,Mass Market
+CUST000447,Kai Chad,59,M,Pune,1,Software Engineer,6-10L,104,773,7,True,False,False,2017-12-03,Mid Income Salaried
+CUST000448,Krisha Narasimhan,41,M,Delhi,1,Teacher,3-6L,50,708,5,True,False,False,2022-05-11,Mass Market
+CUST000449,Girik Sampath,36,M,Delhi,1,Software Engineer,6-10L,130,711,10,False,False,False,2015-10-15,Mid Income Salaried
+CUST000450,Andrew Patil,29,M,Bangalore,1,Government Employee,3-6L,110,768,8,True,False,False,2017-06-06,Mass Market
+CUST000451,Pranit Kala,29,F,Lucknow,2,Software Engineer,10-15L,100,619,10,True,False,True,2018-04-02,Mid Income Salaried
+CUST000452,Vedika Handa,49,M,Kolkata,1,Business Owner,6-10L,102,682,8,True,False,False,2018-02-01,Mid Income Salaried
+CUST000453,Laksh Dubey,46,F,Ahmedabad,2,Consultant,15-25L,74,646,7,True,False,False,2020-05-21,HNI
+CUST000454,Chakrika Chaudhuri,28,M,Mumbai,1,Doctor,25L+,43,835,8,True,False,False,2022-12-07,HNI
+CUST000455,Gayathri Deep,21,M,Surat,2,Software Engineer,6-10L,102,777,6,False,False,False,2018-02-01,Mid Income Salaried
+CUST000456,Mitesh Gaba,25,F,Delhi,1,Teacher,3-6L,84,577,7,False,True,True,2019-07-26,Mass Market
+CUST000457,Noah Sarma,61,F,Kolkata,1,Software Engineer,6-10L,147,622,10,True,False,False,2014-05-23,Mid Income Salaried
+CUST000458,Nirja Patla,45,M,Mumbai,1,Designer,3-6L,128,757,8,True,False,False,2015-12-14,Mass Market
+CUST000459,Sachi Mane,44,M,Nagpur,2,Banker,6-10L,3,689,8,False,False,False,2026-03-21,Mid Income Salaried
+CUST000460,Vivaan Walla,48,M,Chennai,1,Government Employee,10-15L,85,678,6,True,False,False,2019-06-26,Mid Income Salaried
+CUST000461,Dayamai Singh,35,F,Kolkata,1,Business Owner,15-25L,96,846,3,True,False,False,2018-07-31,HNI
+CUST000462,Jhalak Sastry,28,F,Kolkata,1,Government Employee,3-6L,80,786,8,True,False,False,2019-11-23,Mass Market
+CUST000463,Baghyawati Raja,50,F,Mumbai,1,Doctor,6-10L,47,751,6,True,False,False,2022-08-09,Mid Income Salaried
+CUST000464,Neel Iyengar,26,M,Hyderabad,1,Banker,6-10L,47,675,9,True,False,False,2022-08-09,Mid Income Salaried
+CUST000465,Zashil Ben,54,M,Hyderabad,1,Government Employee,10-15L,149,767,3,True,False,False,2014-03-24,Mid Income Salaried
+CUST000466,Kamya Chauhan,36,F,Bangalore,1,Government Employee,10-15L,159,746,8,True,False,False,2013-05-28,Mid Income Salaried
+CUST000467,Bhavani Chacko,46,M,Kolkata,1,Government Employee,6-10L,22,702,9,True,False,False,2024-08-28,Mid Income Salaried
+CUST000468,Anjali Sengupta,65,F,Chennai,1,Software Engineer,6-10L,70,760,8,True,False,False,2020-09-18,Mid Income Salaried
+CUST000469,Rajeshri Chand,35,M,Bangalore,1,Banker,10-15L,15,614,8,True,False,False,2025-03-26,Mid Income Salaried
+CUST000470,Shravya Palla,32,F,Mumbai,1,Government Employee,6-10L,99,857,10,True,False,False,2018-05-02,Mid Income Salaried
+CUST000471,Oeshi Bera,36,M,Delhi,1,Government Employee,6-10L,178,732,9,True,False,False,2011-11-05,Mid Income Salaried
+CUST000472,Yadavi Prakash,51,F,Jaipur,2,Teacher,3-6L,69,803,8,True,False,False,2020-10-18,Mass Market
+CUST000473,Libni Bumb,28,F,Coimbatore,2,Banker,10-15L,143,650,7,True,False,False,2014-09-20,Mid Income Salaried
+CUST000474,Udarsh Bala,34,M,Bhopal,2,Government Employee,6-10L,170,717,9,True,False,False,2012-07-02,Mid Income Salaried
+CUST000475,Hardik Nayak,29,F,Chennai,1,Banker,6-10L,51,644,6,True,False,False,2022-04-11,Mid Income Salaried
+CUST000476,Laksh Barad,29,F,Ahmedabad,2,Designer,3-6L,27,786,8,True,False,False,2024-03-31,Mass Market
+CUST000477,Urmi Dewan,40,F,Hyderabad,1,Government Employee,3-6L,3,776,5,True,False,False,2026-03-21,Mass Market
+CUST000478,Saumya Ahluwalia,47,F,Pune,1,Teacher,3-6L,55,739,9,True,False,False,2021-12-12,Mass Market
+CUST000479,Anirudh Kunda,43,M,Mumbai,1,Banker,6-10L,104,654,9,True,False,False,2017-12-03,Mid Income Salaried
+CUST000480,Mason Wable,41,F,Mumbai,1,Banker,3-6L,97,638,5,True,False,False,2018-07-01,Mass Market
+CUST000481,Indrajit Mani,50,M,Mumbai,1,Banker,6-10L,60,717,5,True,False,False,2021-07-15,Mid Income Salaried
+CUST000482,Charvi Dara,29,M,Delhi,1,Business Owner,10-15L,141,690,8,False,False,False,2014-11-19,Mid Income Salaried
+CUST000483,William Saini,41,M,Ranchi,3,Banker,10-15L,110,675,6,True,False,False,2017-06-06,Mid Income Salaried
+CUST000484,Dev Choudhry,29,M,Delhi,1,Teacher,3-6L,104,821,9,True,False,False,2017-12-03,Mass Market
+CUST000485,Amol Varma,36,M,Bangalore,1,Software Engineer,25L+,117,715,9,False,False,False,2016-11-08,HNI
+CUST000486,Maanas Manne,31,M,Vadodara,2,Designer,3-6L,111,803,5,False,False,False,2017-05-07,Mass Market
+CUST000487,Aarav Pandit,37,F,Lucknow,2,Teacher,3-6L,20,720,8,True,False,False,2024-10-27,Mass Market
+CUST000488,Omaja Grover,20,M,Chennai,1,Banker,6-10L,6,736,5,True,False,False,2025-12-21,Mid Income Salaried
+CUST000489,Jalsa Bir,45,M,Coimbatore,2,Government Employee,3-6L,148,716,10,True,False,False,2014-04-23,Mass Market
+CUST000490,Madhavi Singhal,44,F,Delhi,1,Software Engineer,6-10L,28,610,7,True,False,False,2024-03-01,Mid Income Salaried
+CUST000491,Lila Prakash,33,F,Coimbatore,2,Government Employee,3-6L,127,813,9,True,True,True,2016-01-13,Mass Market
+CUST000492,Amol Parikh,38,F,Ahmedabad,2,Teacher,3-6L,158,711,9,True,False,False,2013-06-27,Mass Market
+CUST000493,Hemani Khosla,39,F,Coimbatore,2,Teacher,3-6L,124,769,8,False,True,True,2016-04-12,Mass Market
+CUST000494,Gaurangi Deol,21,F,Chennai,1,Designer,3-6L,128,671,9,False,False,False,2015-12-14,Mass Market
+CUST000495,Indira Nigam,40,M,Hyderabad,1,Government Employee,10-15L,85,709,10,True,False,False,2019-06-26,Mid Income Salaried
+CUST000496,Ucchal Srinivas,34,M,Jaipur,2,Consultant,6-10L,107,664,5,True,False,False,2017-09-04,Mid Income Salaried
+CUST000497,Krishna Bhatnagar,38,M,Mumbai,1,Software Engineer,10-15L,19,800,6,True,False,False,2024-11-26,Mid Income Salaried
+CUST000498,Balhaar Memon,38,F,Mumbai,1,Government Employee,3-6L,54,740,9,True,False,False,2022-01-11,Mass Market
+CUST000499,Caleb Iyengar,47,M,Mumbai,1,Business Owner,3-6L,121,775,7,True,False,False,2016-07-11,Mass Market
+CUST000500,Diya Mukherjee,47,F,Mumbai,1,Teacher,3-6L,155,808,9,True,False,False,2013-09-25,Mass Market
+CUST000501,Urvashi Kulkarni,41,M,Mumbai,1,Teacher,3-6L,69,795,9,True,False,False,2020-10-18,Mass Market
+CUST000502,Rayaan Mangal,63,F,Bangalore,1,Teacher,10-15L,57,770,9,True,False,False,2021-10-13,Mid Income Salaried
+CUST000503,Champak Narula,59,M,Indore,2,Banker,6-10L,177,628,7,True,False,False,2011-12-05,Mid Income Salaried
+CUST000504,Jeet Pillai,40,F,Hyderabad,1,Consultant,3-6L,158,675,7,True,False,False,2013-06-27,Mass Market
+CUST000505,Mugdha Sarraf,43,F,Kolkata,1,Business Owner,15-25L,92,655,8,True,False,True,2018-11-28,HNI
+CUST000506,Harinakshi Grover,37,F,Jaipur,2,Business Owner,3-6L,133,767,7,True,False,False,2015-07-17,Mass Market
+CUST000507,Widisha Pillai,27,F,Bangalore,1,Government Employee,6-10L,126,731,6,True,False,False,2016-02-12,Mid Income Salaried
+CUST000508,Fitan Samra,58,M,Surat,2,Government Employee,3-6L,169,630,9,True,False,False,2012-08-01,Mass Market
+CUST000509,Qushi Gole,35,M,Visakhapatnam,2,Consultant,15-25L,156,708,9,True,False,False,2013-08-26,HNI
+CUST000510,Ekani Chauhan,29,M,Chennai,1,Business Owner,25L+,69,623,3,True,False,False,2020-10-18,HNI
+CUST000511,Falak Merchant,32,F,Mumbai,1,Software Engineer,10-15L,59,753,9,True,False,True,2021-08-14,Mid Income Salaried
+CUST000512,Sanaya Sandhu,56,M,Pune,1,Business Owner,3-6L,46,612,8,True,False,False,2022-09-08,Mass Market
+CUST000513,Sachi Panchal,31,M,Surat,2,Consultant,10-15L,146,778,9,False,False,False,2014-06-22,Mid Income Salaried
+CUST000514,Brijesh Pandit,27,F,Delhi,1,Government Employee,3-6L,81,745,7,True,False,False,2019-10-24,Mass Market
+CUST000515,Anvi Bhandari,33,M,Lucknow,2,Teacher,3-6L,33,844,8,True,False,False,2023-10-03,Mass Market
+CUST000516,Nidra Patla,33,F,Ahmedabad,2,Software Engineer,15-25L,131,775,8,True,False,False,2015-09-15,HNI
+CUST000517,Azaan Dhar,30,F,Hyderabad,1,Teacher,3-6L,41,693,7,False,False,False,2023-02-05,Mass Market
+CUST000518,Bakhshi Date,36,M,Pune,1,Doctor,6-10L,49,773,8,True,False,False,2022-06-10,Mid Income Salaried
+CUST000519,Warinder Peri,33,M,Delhi,1,Software Engineer,6-10L,4,667,5,True,False,False,2026-02-19,Mid Income Salaried
+CUST000520,Leela Bali,61,F,Kolkata,1,Business Owner,10-15L,128,657,6,True,False,False,2015-12-14,Mid Income Salaried
+CUST000521,Shivani Prabhakar,55,F,Bangalore,1,Business Owner,6-10L,125,742,8,True,False,False,2016-03-13,Mid Income Salaried
+CUST000522,Sachi Bose,38,M,Bangalore,1,Consultant,15-25L,138,601,7,True,True,True,2015-02-17,HNI
+CUST000523,Jeevika Rao,30,F,Kochi,2,Business Owner,6-10L,91,738,8,True,False,False,2018-12-28,Mid Income Salaried
+CUST000524,Arya Krish,35,F,Mumbai,1,Government Employee,3-6L,14,654,9,False,False,False,2025-04-25,Mass Market
+CUST000525,Atharv Grewal,27,M,Hyderabad,1,Software Engineer,15-25L,37,727,5,False,False,False,2023-06-05,HNI
+CUST000526,Zarna Ram,43,M,Patna,3,Doctor,25L+,106,650,9,True,False,False,2017-10-04,HNI
+CUST000527,Adweta Lad,58,M,Hyderabad,1,Banker,10-15L,153,805,8,True,False,False,2013-11-24,Mid Income Salaried
+CUST000528,Tanish Mangal,62,M,Delhi,1,Business Owner,15-25L,68,769,5,True,False,False,2020-11-17,HNI
+CUST000529,Ryan Das,46,F,Ahmedabad,2,Government Employee,10-15L,8,811,9,True,False,False,2025-10-22,Mid Income Salaried
+CUST000530,Ethan Seth,32,M,Kolkata,1,Business Owner,6-10L,124,763,8,True,False,False,2016-04-12,Mid Income Salaried
+CUST000531,Sai Chahal,32,M,Kochi,2,Teacher,6-10L,28,704,9,True,False,True,2024-03-01,Mid Income Salaried
+CUST000532,Idika Bhattacharyya,42,M,Ahmedabad,2,Consultant,10-15L,29,704,9,True,False,True,2024-01-31,Mid Income Salaried
+CUST000533,Charita Dugar,41,M,Bangalore,1,Software Engineer,6-10L,158,633,8,True,False,False,2013-06-27,Mid Income Salaried
+CUST000534,Janaki Trivedi,44,M,Vadodara,2,Software Engineer,10-15L,78,746,8,True,False,False,2020-01-22,Mid Income Salaried
+CUST000535,Jairaj Iyer,29,F,Bangalore,1,Government Employee,3-6L,3,801,5,True,False,False,2026-03-21,Mass Market
+CUST000536,Warjas Tak,29,F,Bhuvaneshwar,3,Business Owner,25L+,133,880,6,True,False,False,2015-07-17,HNI
+CUST000537,Jalsa Pillay,42,M,Hyderabad,1,Business Owner,6-10L,78,680,5,True,False,False,2020-01-22,Mid Income Salaried
+CUST000538,Kai Chadha,35,M,Delhi,1,Doctor,15-25L,95,703,8,True,False,False,2018-08-30,HNI
+CUST000539,Dayamai Rao,19,F,Delhi,1,Doctor,15-25L,172,683,6,True,False,False,2012-05-03,HNI
+CUST000540,Nirja Rout,54,F,Chennai,1,Doctor,6-10L,90,734,8,True,False,False,2019-01-27,Mid Income Salaried
+CUST000541,Jeremiah Nadig,53,M,Visakhapatnam,2,Government Employee,10-15L,179,745,9,True,False,False,2011-10-06,Mid Income Salaried
+CUST000542,Shivani Shukla,33,F,Hyderabad,1,Teacher,3-6L,18,717,7,True,False,False,2024-12-26,Mass Market
+CUST000543,Kabir Gopal,50,M,Chennai,1,Consultant,6-10L,49,791,6,True,False,False,2022-06-10,Mid Income Salaried
+CUST000544,Rachita Thakkar,51,M,Bhuvaneshwar,3,Software Engineer,6-10L,127,680,8,False,False,False,2016-01-13,Mid Income Salaried
+CUST000545,Jeet Vasa,23,M,Mumbai,1,Teacher,6-10L,6,784,8,True,False,False,2025-12-21,Mid Income Salaried
+CUST000546,Daksha Gala,34,M,Nagpur,2,Teacher,6-10L,179,755,9,True,False,False,2011-10-06,Mid Income Salaried
+CUST000547,Ekantika Kar,42,M,Bangalore,1,Doctor,3-6L,176,719,9,True,False,False,2012-01-04,Mass Market
+CUST000548,Zilmil Mander,24,M,Ahmedabad,2,Government Employee,10-15L,43,700,9,True,False,False,2022-12-07,Mid Income Salaried
+CUST000549,Zashil Hegde,48,M,Indore,2,Software Engineer,10-15L,85,878,6,True,False,False,2019-06-26,Mid Income Salaried
+CUST000550,Jeremiah Mitter,29,F,Nagpur,2,Business Owner,6-10L,106,667,7,True,False,False,2017-10-04,Mid Income Salaried
+CUST000551,Yadavi Ganguly,44,M,Bhopal,2,Consultant,15-25L,117,739,7,True,False,False,2016-11-08,HNI
+CUST000552,Onveer Nazareth,28,F,Kolkata,1,Business Owner,6-10L,12,671,5,True,False,False,2025-06-24,Mid Income Salaried
+CUST000553,Ayush Bumb,28,M,Hyderabad,1,Banker,6-10L,170,892,9,False,False,False,2012-07-02,Mid Income Salaried
+CUST000554,Alka Kade,46,F,Indore,2,Designer,10-15L,87,778,5,True,False,False,2019-04-27,Mid Income Salaried
+CUST000555,Azaan Tank,23,F,Indore,2,Business Owner,3-6L,171,676,8,True,False,False,2012-06-02,Mass Market
+CUST000556,Chasmum Subramanian,25,F,Kolkata,1,Consultant,6-10L,30,753,8,False,False,False,2024-01-01,Mid Income Salaried
+CUST000557,Nidra Mishra,26,M,Lucknow,2,Business Owner,3-6L,53,737,7,True,False,False,2022-02-10,Mass Market
+CUST000558,Elijah Bhasin,49,M,Chennai,1,Doctor,10-15L,51,686,10,True,False,False,2022-04-11,Mid Income Salaried
+CUST000559,Ria Sagar,41,M,Bangalore,1,Teacher,6-10L,153,769,9,True,False,False,2013-11-24,Mid Income Salaried
+CUST000560,Ucchal Jani,45,M,Lucknow,2,Software Engineer,15-25L,152,745,8,False,False,False,2013-12-24,HNI
+CUST000561,Maanas Munshi,39,F,Jaipur,2,Teacher,3-6L,35,780,8,True,False,False,2023-08-04,Mass Market
+CUST000562,Hemani Rastogi,36,F,Kolkata,1,Consultant,15-25L,110,717,8,False,False,False,2017-06-06,HNI
+CUST000563,Kamala Varma,61,F,Ranchi,3,Banker,25L+,78,748,8,True,False,False,2020-01-22,HNI
+CUST000564,Eiravati Khurana,38,F,Hyderabad,1,Doctor,15-25L,144,735,5,True,False,False,2014-08-21,HNI
+CUST000565,Jason Loke,41,F,Jaipur,2,Business Owner,15-25L,36,724,9,True,False,False,2023-07-05,HNI
+CUST000566,Yug Dhaliwal,32,F,Jaipur,2,Banker,10-15L,146,722,6,True,False,False,2014-06-22,Mid Income Salaried
+CUST000567,Chandresh Mannan,28,M,Delhi,1,Government Employee,3-6L,111,830,9,True,True,True,2017-05-07,Mass Market
+CUST000568,Omya Kothari,27,F,Mumbai,1,Business Owner,10-15L,54,652,7,True,False,False,2022-01-11,Mid Income Salaried
+CUST000569,Falak Munshi,48,F,Indore,2,Teacher,3-6L,18,748,7,True,False,False,2024-12-26,Mass Market
+CUST000570,Nathaniel Tara,36,F,Ahmedabad,2,Government Employee,3-6L,175,738,8,True,False,False,2012-02-03,Mass Market
+CUST000571,Wishi Morar,28,F,Indore,2,Banker,6-10L,76,834,8,False,False,False,2020-03-22,Mid Income Salaried
+CUST000572,Arin Chana,68,F,Delhi,1,Teacher,3-6L,67,661,7,True,False,False,2020-12-17,Mass Market
+CUST000573,Yashasvi Shankar,39,M,Bhopal,2,Consultant,15-25L,168,672,6,True,False,False,2012-08-31,HNI
+CUST000574,Tanveer Pandit,34,M,Ahmedabad,2,Software Engineer,3-6L,48,657,7,True,False,False,2022-07-10,Mass Market
+CUST000575,Chandresh Manda,66,F,Chennai,1,Designer,3-6L,74,741,8,True,False,False,2020-05-21,Mass Market
+CUST000576,Upma Mangal,34,M,Kolkata,1,Software Engineer,6-10L,42,631,8,True,False,False,2023-01-06,Mid Income Salaried
+CUST000577,Hritik Sankar,47,F,Coimbatore,2,Teacher,6-10L,149,689,9,True,False,False,2014-03-24,Mid Income Salaried
+CUST000578,Aishani Pau,41,F,Chennai,1,Teacher,3-6L,50,580,7,True,False,False,2022-05-11,Mass Market
+CUST000579,Jasmit Bath,61,F,Pune,1,Business Owner,6-10L,26,769,7,True,False,False,2024-04-30,Mid Income Salaried
+CUST000580,Charan Hayer,24,M,Mumbai,1,Designer,3-6L,58,687,5,True,False,False,2021-09-13,Mass Market
+CUST000581,Bhavya Borah,38,M,Lucknow,2,Teacher,10-15L,117,623,6,False,False,False,2016-11-08,Mid Income Salaried
+CUST000582,Yamini Seshadri,44,F,Visakhapatnam,2,Software Engineer,10-15L,85,791,5,False,False,False,2019-06-26,Mid Income Salaried
+CUST000583,Jagat Dave,21,F,Kolkata,1,Software Engineer,6-10L,75,635,7,False,False,False,2020-04-21,Mid Income Salaried
+CUST000584,Meera Prakash,45,M,Mumbai,1,Software Engineer,10-15L,117,820,9,True,False,True,2016-11-08,Mid Income Salaried
+CUST000585,Jasmit Dhawan,66,M,Jaipur,2,Banker,6-10L,27,674,9,False,False,True,2024-03-31,Mid Income Salaried
+CUST000586,Yashodhara Ratti,44,M,Kolkata,1,Teacher,3-6L,164,824,9,True,False,False,2012-12-29,Mass Market
+CUST000587,Chakradev Barad,29,F,Kolkata,1,Banker,6-10L,114,769,7,True,False,False,2017-02-06,Mid Income Salaried
+CUST000588,Gauri Som,25,M,Mumbai,1,Government Employee,3-6L,21,714,8,True,False,False,2024-09-27,Mass Market
+CUST000589,Manthan Varma,29,F,Bhopal,2,Software Engineer,10-15L,69,660,9,True,False,False,2020-10-18,Mid Income Salaried
+CUST000590,Falak Nagar,23,M,Delhi,1,Government Employee,3-6L,175,759,7,True,False,False,2012-02-03,Mass Market
+CUST000591,Maya Mistry,54,F,Delhi,1,Government Employee,3-6L,21,740,8,False,False,False,2024-09-27,Mass Market
+CUST000592,Yashica Upadhyay,43,F,Visakhapatnam,2,Teacher,3-6L,115,709,7,True,False,False,2017-01-07,Mass Market
+CUST000593,Chandani Soman,26,F,Kochi,2,Designer,6-10L,37,838,9,True,False,False,2023-06-05,Mid Income Salaried
+CUST000594,Jyoti Narula,51,M,Bangalore,1,Teacher,3-6L,168,708,7,False,True,True,2012-08-31,Mass Market
+CUST000595,Omaja Morar,30,M,Hyderabad,1,Doctor,3-6L,149,726,9,True,False,False,2014-03-24,Mass Market
+CUST000596,Urvi Lanka,30,M,Bangalore,1,Banker,3-6L,91,782,7,True,False,False,2018-12-28,Mass Market
+CUST000597,Charan Srinivasan,36,M,Kochi,2,Teacher,3-6L,160,773,9,True,False,False,2013-04-28,Mass Market
+CUST000598,Lajita Divan,42,M,Delhi,1,Business Owner,6-10L,143,747,6,True,False,False,2014-09-20,Mid Income Salaried
+CUST000599,Azad Choudhary,58,M,Vadodara,2,Banker,10-15L,127,701,5,True,False,False,2016-01-13,Mid Income Salaried
+CUST000600,Anirudh Sastry,49,F,Pune,1,Teacher,3-6L,20,607,7,True,False,False,2024-10-27,Mass Market
+CUST000601,Omya Doshi,50,M,Coimbatore,2,Doctor,3-6L,148,651,9,True,False,False,2014-04-23,Mass Market
+CUST000602,Samar Roy,33,F,Guwahati,3,Banker,6-10L,59,741,7,True,False,True,2021-08-14,Mid Income Salaried
+CUST000603,David Devi,45,M,Indore,2,Doctor,6-10L,94,711,8,True,False,False,2018-09-29,Mid Income Salaried
+CUST000604,Ekta Sridhar,40,M,Kochi,2,Software Engineer,15-25L,38,725,6,True,False,False,2023-05-06,HNI
+CUST000605,Dipta Ghose,59,M,Pune,1,Consultant,15-25L,132,788,9,True,False,False,2015-08-16,HNI
+CUST000606,Hema Pandya,50,F,Nagpur,2,Software Engineer,6-10L,142,643,9,True,False,True,2014-10-20,Mid Income Salaried
+CUST000607,Veda Handa,51,M,Bangalore,1,Teacher,3-6L,153,764,8,True,False,False,2013-11-24,Mass Market
+CUST000608,Arya Misra,31,M,Mumbai,1,Business Owner,3-6L,5,732,5,True,False,False,2026-01-20,Mass Market
+CUST000609,Chameli Mani,45,M,Pune,1,Teacher,3-6L,43,723,8,True,False,False,2022-12-07,Mass Market
+CUST000610,Vrinda Nadig,43,F,Bhopal,2,Business Owner,15-25L,13,813,9,True,False,False,2025-05-25,HNI
+CUST000611,Ikshita Mahal,41,F,Hyderabad,1,Teacher,3-6L,174,779,6,True,False,False,2012-03-04,Mass Market
+CUST000612,Jairaj Raghavan,40,F,Kolkata,1,Banker,15-25L,14,739,9,False,False,False,2025-04-25,HNI
+CUST000613,Hemani Dhingra,58,M,Chennai,1,Software Engineer,6-10L,148,837,9,True,False,False,2014-04-23,Mid Income Salaried
+CUST000614,Brijesh Mani,48,F,Indore,2,Designer,3-6L,60,623,3,True,False,False,2021-07-15,Mass Market
+CUST000615,Hiral Sathe,24,M,Bangalore,1,Doctor,10-15L,157,719,8,True,False,False,2013-07-27,Mid Income Salaried
+CUST000616,Varenya Kala,44,F,Nagpur,2,Business Owner,3-6L,167,744,7,True,False,False,2012-09-30,Mass Market
+CUST000617,Anika Magar,40,F,Kolkata,1,Software Engineer,10-15L,109,661,9,True,False,False,2017-07-06,Mid Income Salaried
+CUST000618,Ikbal Khatri,32,M,Chennai,1,Teacher,3-6L,44,774,8,True,True,True,2022-11-07,Mass Market
+CUST000619,Chandresh Wali,26,M,Coimbatore,2,Banker,10-15L,13,648,8,True,False,False,2025-05-25,Mid Income Salaried
+CUST000620,Viraj Ben,32,F,Chennai,1,Consultant,25L+,156,765,9,True,False,False,2013-08-26,HNI
+CUST000621,Odika Narayanan,42,F,Guwahati,3,Banker,3-6L,158,824,9,True,False,False,2013-06-27,Mass Market
+CUST000622,Harish Devan,42,F,Visakhapatnam,2,Banker,10-15L,49,738,9,True,False,False,2022-06-10,Mid Income Salaried
+CUST000623,Nakul Ray,60,M,Bhopal,2,Banker,6-10L,20,637,8,True,False,False,2024-10-27,Mid Income Salaried
+CUST000624,Vansha Iyengar,38,M,Bangalore,1,Consultant,6-10L,132,657,6,True,False,False,2015-08-16,Mid Income Salaried
+CUST000625,Ekani Mangal,63,M,Chennai,1,Software Engineer,15-25L,156,757,9,True,False,False,2013-08-26,HNI
+CUST000626,Gaurav Kata,45,F,Lucknow,2,Software Engineer,6-10L,36,721,8,True,True,True,2023-07-05,Mid Income Salaried
+CUST000627,Parth Sahni,59,F,Delhi,1,Banker,6-10L,14,545,9,True,False,False,2025-04-25,Mid Income Salaried
+CUST000628,Balhaar Ranganathan,29,M,Kolkata,1,Government Employee,3-6L,150,801,7,True,False,False,2014-02-22,Mass Market
+CUST000629,Quincy Mann,31,M,Bangalore,1,Business Owner,3-6L,142,729,7,True,True,True,2014-10-20,Mass Market
+CUST000630,Aditya Misra,52,F,Bangalore,1,Designer,6-10L,136,667,6,True,False,False,2015-04-18,Mid Income Salaried
+CUST000631,Gautami Mane,50,F,Chennai,1,Designer,3-6L,42,785,5,True,False,False,2023-01-06,Mass Market
+CUST000632,Wakeeta Desai,44,F,Mumbai,1,Consultant,3-6L,73,676,8,True,False,False,2020-06-20,Mass Market
+CUST000633,Anjali Hans,23,F,Chennai,1,Government Employee,6-10L,145,675,8,True,False,False,2014-07-22,Mid Income Salaried
+CUST000634,Ganga Gaba,44,M,Delhi,1,Business Owner,10-15L,171,743,9,True,False,False,2012-06-02,Mid Income Salaried
+CUST000635,Aarini Grewal,28,M,Indore,2,Banker,3-6L,105,836,7,True,False,False,2017-11-03,Mass Market
+CUST000636,Geetika Merchant,30,F,Bangalore,1,Business Owner,6-10L,165,847,7,True,False,False,2012-11-29,Mid Income Salaried
+CUST000637,Parth Ravi,37,F,Mumbai,1,Government Employee,3-6L,70,743,8,True,False,False,2020-09-18,Mass Market
+CUST000638,Yutika Narang,45,M,Hyderabad,1,Banker,6-10L,136,750,9,True,False,False,2015-04-18,Mid Income Salaried
+CUST000639,Nandini Chandran,42,M,Indore,2,Banker,6-10L,54,771,9,True,True,True,2022-01-11,Mid Income Salaried
+CUST000640,Logan Sood,55,M,Hyderabad,1,Consultant,10-15L,95,638,6,True,False,False,2018-08-30,Mid Income Salaried
+CUST000641,Yuvraj Ahuja,47,M,Jaipur,2,Doctor,10-15L,93,762,10,True,False,False,2018-10-29,Mid Income Salaried
+CUST000642,Leela Keer,54,F,Kochi,2,Business Owner,15-25L,143,713,9,True,False,False,2014-09-20,HNI
+CUST000643,Amara Narayan,31,F,Mumbai,1,Doctor,25L+,73,741,6,True,False,False,2020-06-20,HNI
+CUST000644,Advay Lal,28,F,Bangalore,1,Government Employee,3-6L,47,705,7,True,False,False,2022-08-09,Mass Market
+CUST000645,Warinder Bhatia,49,F,Hyderabad,1,Banker,15-25L,134,805,6,True,False,False,2015-06-17,HNI
+CUST000646,Udyati Mohanty,48,F,Hyderabad,1,Business Owner,25L+,147,774,8,True,False,False,2014-05-23,HNI
+CUST000647,Nidra Thakkar,35,M,Hyderabad,1,Doctor,15-25L,10,548,9,True,False,False,2025-08-23,HNI
+CUST000648,Jacob Merchant,43,F,Bangalore,1,Government Employee,10-15L,108,732,9,True,True,True,2017-08-05,Mid Income Salaried
+CUST000649,Timothy Kanda,49,F,Pune,1,Software Engineer,3-6L,105,762,5,True,False,False,2017-11-03,Mass Market
+CUST000650,Vanya Dua,33,M,Mumbai,1,Business Owner,3-6L,149,749,6,True,False,False,2014-03-24,Mass Market
+CUST000651,Kashvi Sagar,28,M,Bangalore,1,Software Engineer,10-15L,63,762,7,True,False,False,2021-04-16,Mid Income Salaried
+CUST000652,Tejas Kota,60,M,Mumbai,1,Designer,10-15L,94,827,7,True,False,False,2018-09-29,Mid Income Salaried
+CUST000653,Sanya Wable,52,F,Bangalore,1,Government Employee,6-10L,141,740,8,True,False,False,2014-11-19,Mid Income Salaried
+CUST000654,Faras Choudhury,28,F,Bangalore,1,Software Engineer,15-25L,150,748,5,True,False,False,2014-02-22,HNI
+CUST000655,Yashasvi Jain,54,F,Mumbai,1,Government Employee,3-6L,150,788,8,True,False,False,2014-02-22,Mass Market
+CUST000656,Nitesh Narang,32,F,Jaipur,2,Consultant,3-6L,91,792,3,True,False,False,2018-12-28,Mass Market
+CUST000657,Jackson Jha,51,M,Delhi,1,Consultant,10-15L,120,662,10,True,True,True,2016-08-10,Mid Income Salaried
+CUST000658,Gavin Uppal,37,F,Lucknow,2,Software Engineer,6-10L,86,562,9,True,False,False,2019-05-27,Mid Income Salaried
+CUST000659,Christopher Setty,44,M,Mumbai,1,Business Owner,3-6L,159,719,5,True,False,False,2013-05-28,Mass Market
+CUST000660,Yochana Sagar,48,M,Pune,1,Government Employee,10-15L,98,769,7,True,False,False,2018-06-01,Mid Income Salaried
+CUST000661,Dalbir Shere,37,M,Chennai,1,Teacher,3-6L,150,742,7,True,False,False,2014-02-22,Mass Market
+CUST000662,Anthony Randhawa,54,M,Mumbai,1,Government Employee,6-10L,100,817,8,True,False,False,2018-04-02,Mid Income Salaried
+CUST000663,Aarush Kamdar,24,F,Ahmedabad,2,Banker,10-15L,48,730,10,True,False,False,2022-07-10,Mid Income Salaried
+CUST000664,Chakradev Sampath,25,M,Hyderabad,1,Designer,3-6L,146,804,8,True,False,False,2014-06-22,Mass Market
+CUST000665,Devansh Bhasin,35,F,Bangalore,1,Teacher,3-6L,68,701,7,True,False,False,2020-11-17,Mass Market
+CUST000666,Urmi Balay,35,M,Delhi,1,Government Employee,3-6L,146,750,4,False,False,False,2014-06-22,Mass Market
+CUST000667,Nilima Gole,63,M,Surat,2,Banker,3-6L,176,753,9,True,False,False,2012-01-04,Mass Market
+CUST000668,Osha Prasad,61,M,Visakhapatnam,2,Government Employee,3-6L,175,871,8,True,False,False,2012-02-03,Mass Market
+CUST000669,Saumya Purohit,25,F,Surat,2,Software Engineer,6-10L,121,609,7,True,False,False,2016-07-11,Mid Income Salaried
+CUST000670,Faris Zacharia,37,M,Surat,2,Government Employee,6-10L,149,690,6,True,False,False,2014-03-24,Mid Income Salaried
+CUST000671,Ijaya Dani,24,F,Delhi,1,Government Employee,3-6L,84,775,5,True,False,False,2019-07-26,Mass Market
+CUST000672,Maya Wadhwa,43,M,Kolkata,1,Software Engineer,15-25L,95,820,7,True,False,False,2018-08-30,HNI
+CUST000673,Udant Aggarwal,56,M,Pune,1,Government Employee,15-25L,35,736,8,True,False,True,2023-08-04,HNI
+CUST000674,Chanchal Sheth,42,M,Visakhapatnam,2,Designer,3-6L,29,726,9,True,False,False,2024-01-31,Mass Market
+CUST000675,Ladli Karpe,44,M,Ahmedabad,2,Banker,10-15L,137,797,6,True,False,False,2015-03-19,Mid Income Salaried
+CUST000676,Triveni Pal,49,M,Pune,1,Designer,3-6L,66,776,9,True,False,False,2021-01-16,Mass Market
+CUST000677,Anya Gulati,61,F,Ahmedabad,2,Government Employee,3-6L,94,697,7,True,False,False,2018-09-29,Mass Market
+CUST000678,Azad Saini,31,F,Hyderabad,1,Software Engineer,6-10L,141,781,6,True,False,False,2014-11-19,Mid Income Salaried
+CUST000679,Wridesh Jhaveri,27,M,Jaipur,2,Software Engineer,6-10L,139,819,7,False,False,False,2015-01-18,Mid Income Salaried
+CUST000680,Harrison Bandi,48,M,Coimbatore,2,Software Engineer,6-10L,96,843,9,True,False,False,2018-07-31,Mid Income Salaried
+CUST000681,Chanakya Konda,31,F,Surat,2,Doctor,10-15L,37,805,7,True,False,False,2023-06-05,Mid Income Salaried
+CUST000682,Neelima Sarna,29,F,Jaipur,2,Government Employee,3-6L,113,774,3,True,False,False,2017-03-08,Mass Market
+CUST000683,Teerth Bhalla,26,F,Indore,2,Business Owner,6-10L,146,716,9,True,False,False,2014-06-22,Mid Income Salaried
+CUST000684,Yahvi Mann,42,F,Jaipur,2,Government Employee,3-6L,23,756,5,True,False,False,2024-07-29,Mass Market
+CUST000685,Eiravati Nagi,41,M,Hyderabad,1,Teacher,6-10L,139,712,6,True,False,False,2015-01-18,Mid Income Salaried
+CUST000686,Chasmum Dhar,26,F,Indore,2,Software Engineer,3-6L,166,732,7,True,False,False,2012-10-30,Mass Market
+CUST000687,Odika Mital,33,M,Chennai,1,Software Engineer,6-10L,41,651,9,False,True,True,2023-02-05,Mid Income Salaried
+CUST000688,Darsh Gill,50,F,Chennai,1,Designer,3-6L,115,804,8,True,False,False,2017-01-07,Mass Market
+CUST000689,Warhi Batta,45,M,Surat,2,Business Owner,6-10L,82,646,5,False,False,False,2019-09-24,Mid Income Salaried
+CUST000690,Lakshmi Vohra,28,F,Kolkata,1,Teacher,3-6L,40,692,7,True,False,False,2023-03-07,Mass Market
+CUST000691,Omaja Rege,26,M,Bangalore,1,Government Employee,3-6L,67,726,7,True,False,False,2020-12-17,Mass Market
+CUST000692,Charita Puri,57,F,Hyderabad,1,Banker,10-15L,116,849,8,True,True,True,2016-12-08,Mid Income Salaried
+CUST000693,Urvashi Khosla,25,F,Bangalore,1,Doctor,6-10L,56,693,7,True,False,False,2021-11-12,Mid Income Salaried
+CUST000694,Charita Dhawan,38,F,Bangalore,1,Designer,10-15L,13,703,7,True,False,False,2025-05-25,Mid Income Salaried
+CUST000695,Dalbir Sachar,58,F,Indore,2,Designer,6-10L,16,684,9,False,False,True,2025-02-24,Mid Income Salaried
+CUST000696,Krish Rama,46,M,Mumbai,1,Designer,3-6L,73,828,8,True,False,False,2020-06-20,Mass Market
+CUST000697,Aadhya Jani,33,M,Hyderabad,1,Government Employee,6-10L,179,537,9,True,False,False,2011-10-06,Mid Income Salaried
+CUST000698,Farhan Sengupta,42,M,Ahmedabad,2,Business Owner,3-6L,26,655,8,True,False,False,2024-04-30,Mass Market
+CUST000699,George Wason,41,M,Indore,2,Banker,6-10L,42,898,9,True,False,False,2023-01-06,Mid Income Salaried
+CUST000700,Charan Loyal,30,M,Bangalore,1,Business Owner,25L+,168,758,8,True,False,False,2012-08-31,HNI
+CUST000701,Balveer Bora,33,F,Mumbai,1,Consultant,10-15L,94,648,9,True,True,True,2018-09-29,Mid Income Salaried
+CUST000702,Teerth Srinivas,27,F,Mumbai,1,Teacher,3-6L,128,717,9,True,False,False,2015-12-14,Mass Market
+CUST000703,Gaurangi Mitter,28,F,Bangalore,1,Teacher,3-6L,156,724,6,True,False,False,2013-08-26,Mass Market
+CUST000704,Siddharth Gupta,54,F,Delhi,1,Business Owner,10-15L,141,775,9,True,False,False,2014-11-19,Mid Income Salaried
+CUST000705,Varenya Kibe,26,M,Ahmedabad,2,Software Engineer,15-25L,161,878,5,True,False,False,2013-03-29,HNI
+CUST000706,Mekhala Khatri,49,M,Bangalore,1,Software Engineer,10-15L,51,805,3,True,False,False,2022-04-11,Mid Income Salaried
+CUST000707,Barkha Rai,41,M,Mumbai,1,Government Employee,3-6L,167,685,7,True,False,False,2012-09-30,Mass Market
+CUST000708,Jagrati Morar,38,F,Chennai,1,Banker,15-25L,36,771,10,True,False,False,2023-07-05,HNI
+CUST000709,Jagvi Varghese,39,F,Delhi,1,Teacher,3-6L,149,675,8,True,False,False,2014-03-24,Mass Market
+CUST000710,Unnati Chaudhari,50,F,Mumbai,1,Software Engineer,6-10L,158,693,8,True,False,False,2013-06-27,Mid Income Salaried
+CUST000711,Ekaja Jani,60,F,Mumbai,1,Teacher,6-10L,166,606,9,True,False,False,2012-10-30,Mid Income Salaried
+CUST000712,Dhriti Sachdev,45,M,Delhi,1,Banker,10-15L,17,618,8,True,True,True,2025-01-25,Mid Income Salaried
+CUST000713,Timothy Dhingra,52,F,Ahmedabad,2,Teacher,3-6L,58,662,9,True,False,False,2021-09-13,Mass Market
+CUST000714,Advika Sahni,60,F,Ahmedabad,2,Government Employee,3-6L,171,683,10,True,False,False,2012-06-02,Mass Market
+CUST000715,Michael Hayre,40,F,Mumbai,1,Software Engineer,10-15L,150,740,10,True,False,False,2014-02-22,Mid Income Salaried
+CUST000716,Victor Raghavan,18,M,Chennai,1,Government Employee,3-6L,49,684,9,True,False,False,2022-06-10,Mass Market
+CUST000717,Xalak Nazareth,41,F,Mumbai,1,Business Owner,25L+,116,516,6,False,False,False,2016-12-08,HNI
+CUST000718,Vrinda Swaminathan,23,M,Bhuvaneshwar,3,Government Employee,6-10L,165,652,7,True,False,False,2012-11-29,Mid Income Salaried
+CUST000719,Om Pandey,33,F,Nagpur,2,Software Engineer,6-10L,99,717,4,False,False,False,2018-05-02,Mid Income Salaried
+CUST000720,Logan Suresh,60,M,Mumbai,1,Business Owner,25L+,3,707,8,False,False,False,2026-03-21,HNI
+CUST000721,Daniel Viswanathan,44,F,Mumbai,1,Teacher,3-6L,59,819,8,True,True,True,2021-08-14,Mass Market
+CUST000722,Falan Bava,31,F,Kochi,2,Doctor,6-10L,149,680,2,True,True,True,2014-03-24,Mid Income Salaried
+CUST000723,Nitara Devan,22,F,Chennai,1,Teacher,3-6L,96,777,5,True,False,False,2018-07-31,Mass Market
+CUST000724,Ekansh Dora,39,F,Visakhapatnam,2,Consultant,6-10L,148,719,3,True,False,False,2014-04-23,Mid Income Salaried
+CUST000725,Tejas Tiwari,20,F,Chennai,1,Consultant,6-10L,179,717,5,True,False,False,2011-10-06,Mid Income Salaried
+CUST000726,Kashvi Bhasin,24,F,Delhi,1,Software Engineer,10-15L,150,666,5,True,True,True,2014-02-22,Mid Income Salaried
+CUST000727,Vinaya Babu,34,M,Bangalore,1,Consultant,15-25L,114,716,8,False,False,False,2017-02-06,HNI
+CUST000728,Nisha Arora,29,F,Ahmedabad,2,Teacher,10-15L,164,670,8,True,False,False,2012-12-29,Mid Income Salaried
+CUST000729,Anvi Wason,47,F,Bangalore,1,Doctor,6-10L,86,731,8,True,False,False,2019-05-27,Mid Income Salaried
+CUST000730,Anay Thakkar,43,F,Ahmedabad,2,Designer,10-15L,150,705,9,True,False,False,2014-02-22,Mid Income Salaried
+CUST000731,Praneel Chhabra,34,F,Hyderabad,1,Consultant,3-6L,24,659,6,True,True,True,2024-06-29,Mass Market
+CUST000732,Manthan Khosla,31,M,Jaipur,2,Government Employee,3-6L,131,784,9,True,False,False,2015-09-15,Mass Market
+CUST000733,Zayyan Pandya,32,M,Delhi,1,Banker,6-10L,127,748,6,True,False,False,2016-01-13,Mid Income Salaried
+CUST000734,Mekhala Brar,56,M,Pune,1,Designer,3-6L,113,691,9,True,False,False,2017-03-08,Mass Market
+CUST000735,Nidra Sharaf,25,M,Kolkata,1,Business Owner,6-10L,92,777,8,True,False,False,2018-11-28,Mid Income Salaried
+CUST000736,Upkaar Mital,35,M,Chennai,1,Teacher,3-6L,92,715,6,True,False,False,2018-11-28,Mass Market
+CUST000737,Azad Chander,31,M,Chennai,1,Teacher,3-6L,62,664,5,True,False,False,2021-05-16,Mass Market
+CUST000738,Ladli Purohit,32,F,Vadodara,2,Software Engineer,10-15L,65,725,9,False,False,False,2021-02-15,Mid Income Salaried
+CUST000739,Daksh Andra,41,M,Bangalore,1,Designer,6-10L,31,715,8,True,True,True,2023-12-02,Mid Income Salaried
+CUST000740,Fitan Tata,53,M,Visakhapatnam,2,Software Engineer,3-6L,142,659,8,True,False,False,2014-10-20,Mass Market
+CUST000741,Garima Chandran,27,F,Vadodara,2,Software Engineer,6-10L,172,615,8,True,False,False,2012-05-03,Mid Income Salaried
+CUST000742,Victor Kakar,31,M,Indore,2,Software Engineer,10-15L,161,697,8,True,False,False,2013-03-29,Mid Income Salaried
+CUST000743,Anika Batra,64,F,Mumbai,1,Software Engineer,6-10L,72,757,9,True,True,True,2020-07-20,Mid Income Salaried
+CUST000744,Avni Bali,31,M,Chennai,1,Doctor,25L+,133,675,8,False,False,False,2015-07-17,HNI
+CUST000745,Divya Babu,49,M,Lucknow,2,Government Employee,3-6L,120,884,9,False,True,True,2016-08-10,Mass Market
+CUST000746,Maanas Rao,38,F,Kolkata,1,Software Engineer,3-6L,128,778,6,True,True,True,2015-12-14,Mass Market
+CUST000747,Chandani Gaba,27,F,Delhi,1,Banker,6-10L,63,805,7,True,False,False,2021-04-16,Mid Income Salaried
+CUST000748,Lopa Zachariah,43,F,Kochi,2,Software Engineer,15-25L,10,772,7,False,False,False,2025-08-23,HNI
+CUST000749,Leena Dey,42,M,Bangalore,1,Software Engineer,6-10L,25,840,6,True,False,False,2024-05-30,Mid Income Salaried
+CUST000750,Xiti Pal,39,F,Chennai,1,Software Engineer,3-6L,42,669,10,False,False,False,2023-01-06,Mass Market
+CUST000751,Guneet Sarkar,25,M,Delhi,1,Banker,6-10L,55,554,8,True,False,False,2021-12-12,Mid Income Salaried
+CUST000752,Faqid Oak,24,M,Bangalore,1,Doctor,6-10L,137,723,6,True,False,False,2015-03-19,Mid Income Salaried
+CUST000753,Eta Balan,29,M,Hyderabad,1,Software Engineer,15-25L,84,778,3,True,False,False,2019-07-26,HNI
+CUST000754,Shravya Swaminathan,44,F,Ahmedabad,2,Government Employee,6-10L,40,730,8,True,False,False,2023-03-07,Mid Income Salaried
+CUST000755,Ishani Prashad,38,M,Mumbai,1,Government Employee,3-6L,166,738,4,True,False,False,2012-10-30,Mass Market
+CUST000756,Quincy Rai,30,M,Vadodara,2,Government Employee,3-6L,159,806,7,True,False,True,2013-05-28,Mass Market
+CUST000757,Chakrika Koshy,26,M,Bangalore,1,Government Employee,3-6L,9,745,6,True,False,False,2025-09-22,Mass Market
+CUST000758,Fitan Loyal,53,F,Pune,1,Software Engineer,10-15L,123,772,3,True,False,False,2016-05-12,Mid Income Salaried
+CUST000759,Lajita Dube,29,F,Bangalore,1,Business Owner,3-6L,60,659,6,True,False,False,2021-07-15,Mass Market
+CUST000760,Edhitha Patel,41,F,Bhuvaneshwar,3,Business Owner,3-6L,174,649,9,True,False,False,2012-03-04,Mass Market
+CUST000761,Gavin Ahluwalia,32,F,Hyderabad,1,Government Employee,6-10L,120,825,8,True,False,False,2016-08-10,Mid Income Salaried
+CUST000762,Sai Parsa,31,M,Jaipur,2,Business Owner,3-6L,149,727,8,True,False,False,2014-03-24,Mass Market
+CUST000763,Harsh Deo,31,F,Mumbai,1,Teacher,3-6L,119,679,7,True,False,False,2016-09-09,Mass Market
+CUST000764,Rachit Sankar,35,F,Pune,1,Business Owner,6-10L,135,680,7,True,False,False,2015-05-18,Mid Income Salaried
+CUST000765,Yauvani Reddy,63,M,Kochi,2,Designer,6-10L,111,678,5,True,True,True,2017-05-07,Mid Income Salaried
+CUST000766,Atharv Chakraborty,34,M,Delhi,1,Government Employee,10-15L,118,674,8,True,False,False,2016-10-09,Mid Income Salaried
+CUST000767,Girik Nair,25,M,Pune,1,Teacher,6-10L,118,637,10,True,False,False,2016-10-09,Mid Income Salaried
+CUST000768,Advik Manne,36,M,Mumbai,1,Banker,3-6L,85,676,8,True,False,False,2019-06-26,Mass Market
+CUST000769,Lipika Chad,27,M,Jaipur,2,Business Owner,6-10L,24,707,9,True,False,False,2024-06-29,Mid Income Salaried
+CUST000770,Omkaar Rai,43,M,Hyderabad,1,Software Engineer,6-10L,14,681,4,False,False,False,2025-04-25,Mid Income Salaried
+CUST000771,Liam Luthra,33,F,Vadodara,2,Banker,15-25L,48,813,6,True,False,False,2022-07-10,HNI
+CUST000772,Amrita Tailor,45,F,Delhi,1,Government Employee,6-10L,33,739,8,False,True,True,2023-10-03,Mid Income Salaried
+CUST000773,Dev Ganesh,41,F,Bangalore,1,Government Employee,6-10L,130,737,6,True,False,False,2015-10-15,Mid Income Salaried
+CUST000774,Anya Sama,55,M,Mumbai,1,Business Owner,3-6L,171,672,9,True,False,False,2012-06-02,Mass Market
+CUST000775,Veda Bose,29,M,Delhi,1,Software Engineer,15-25L,74,712,9,True,False,False,2020-05-21,HNI
+CUST000776,Zayan Koshy,48,F,Pune,1,Designer,3-6L,17,743,8,True,False,False,2025-01-25,Mass Market
+CUST000777,Rohan Shankar,32,F,Pune,1,Business Owner,15-25L,15,767,3,True,False,False,2025-03-26,HNI
+CUST000778,Krishna Modi,27,M,Pune,1,Banker,10-15L,48,714,5,True,False,False,2022-07-10,Mid Income Salaried
+CUST000779,Meghana Natarajan,48,F,Mumbai,1,Software Engineer,10-15L,85,790,8,False,False,False,2019-06-26,Mid Income Salaried
+CUST000780,Forum Sarraf,50,F,Mumbai,1,Government Employee,3-6L,123,721,7,True,False,False,2016-05-12,Mass Market
+CUST000781,Qushi Deshpande,22,M,Visakhapatnam,2,Government Employee,6-10L,56,772,8,True,False,False,2021-11-12,Mid Income Salaried
+CUST000782,Ekani Iyer,63,F,Chennai,1,Software Engineer,10-15L,157,688,9,True,False,True,2013-07-27,Mid Income Salaried
+CUST000783,Dipta Goel,44,F,Pune,1,Government Employee,6-10L,162,652,9,False,False,False,2013-02-27,Mid Income Salaried
+CUST000784,Eiravati Manne,38,M,Hyderabad,1,Banker,10-15L,130,737,9,True,False,False,2015-10-15,Mid Income Salaried
+CUST000785,Xavier Nanda,45,M,Hyderabad,1,Consultant,25L+,3,802,3,True,False,False,2026-03-21,HNI
+CUST000786,Avni Ramaswamy,40,M,Chennai,1,Teacher,10-15L,109,757,8,True,False,False,2017-07-06,Mid Income Salaried
+CUST000787,Ishaan Iyengar,64,F,Bangalore,1,Banker,10-15L,179,747,7,True,False,False,2011-10-06,Mid Income Salaried
+CUST000788,Avi Shenoy,28,M,Bangalore,1,Consultant,6-10L,4,697,9,True,False,False,2026-02-19,Mid Income Salaried
+CUST000789,Raksha Manne,33,M,Vadodara,2,Consultant,3-6L,89,668,10,False,False,False,2019-02-26,Mass Market
+CUST000790,Nilima Tata,36,F,Vadodara,2,Teacher,3-6L,120,756,9,False,False,False,2016-08-10,Mass Market
+CUST000791,Chavvi Khurana,23,M,Kolkata,1,Banker,15-25L,79,748,7,True,False,False,2019-12-23,HNI
+CUST000792,Mitesh Sampath,39,M,Chennai,1,Software Engineer,6-10L,87,684,5,True,False,False,2019-04-27,Mid Income Salaried
+CUST000793,Ethan Sen,33,F,Delhi,1,Software Engineer,25L+,163,792,8,True,False,False,2013-01-28,HNI
+CUST000794,Nandini Warrior,35,M,Bhopal,2,Consultant,6-10L,81,663,7,True,False,False,2019-10-24,Mid Income Salaried
+CUST000795,Balhaar Parsa,26,F,Nagpur,2,Business Owner,15-25L,98,726,8,True,False,False,2018-06-01,HNI
+CUST000796,Ikbal Kothari,30,M,Kolkata,1,Business Owner,3-6L,12,826,5,False,False,False,2025-06-24,Mass Market
+CUST000797,Ojas Basu,26,F,Delhi,1,Doctor,15-25L,42,776,7,True,False,False,2023-01-06,HNI
+CUST000798,Garima Sani,26,M,Pune,1,Teacher,3-6L,28,697,10,True,False,False,2024-03-01,Mass Market
+CUST000799,Advaith Chaudhari,49,M,Bangalore,1,Teacher,3-6L,136,769,5,True,False,False,2015-04-18,Mass Market
+CUST000800,Tristan Uppal,38,F,Ahmedabad,2,Banker,6-10L,14,730,6,True,False,False,2025-04-25,Mid Income Salaried
+CUST000801,Sanaya Prasad,46,F,Pune,1,Doctor,6-10L,82,542,8,True,False,False,2019-09-24,Mid Income Salaried
+CUST000802,Ubika Tella,32,M,Mumbai,1,Teacher,3-6L,115,661,7,True,False,False,2017-01-07,Mass Market
+CUST000803,Hemani Bakshi,57,F,Lucknow,2,Consultant,25L+,146,717,8,True,False,False,2014-06-22,HNI
+CUST000804,Henry Merchant,39,F,Lucknow,2,Teacher,3-6L,75,697,7,True,False,False,2020-04-21,Mass Market
+CUST000805,Frederick D’Alia,29,M,Kochi,2,Banker,6-10L,36,736,9,True,False,False,2023-07-05,Mid Income Salaried
+CUST000806,Ijaya Muni,36,F,Mumbai,1,Government Employee,3-6L,112,793,8,True,False,False,2017-04-07,Mass Market
+CUST000807,Tamanna Jhaveri,43,F,Mumbai,1,Banker,3-6L,53,699,9,True,False,False,2022-02-10,Mass Market
+CUST000808,Ijaya Soni,27,F,Bangalore,1,Government Employee,3-6L,122,677,8,True,False,False,2016-06-11,Mass Market
+CUST000809,Raksha Sethi,41,F,Mumbai,1,Software Engineer,3-6L,60,741,9,True,False,False,2021-07-15,Mass Market
+CUST000810,Ekalinga Mital,50,F,Chennai,1,Teacher,3-6L,173,699,7,True,False,False,2012-04-03,Mass Market
+CUST000811,Ishwar Bajaj,33,M,Jaipur,2,Business Owner,3-6L,124,710,5,True,False,False,2016-04-12,Mass Market
+CUST000812,Ikbal Gala,29,M,Jaipur,2,Business Owner,10-15L,157,742,8,True,False,False,2013-07-27,Mid Income Salaried
+CUST000813,Zaitra Ghosh,54,F,Ahmedabad,2,Teacher,6-10L,21,866,7,True,False,False,2024-09-27,Mid Income Salaried
+CUST000814,Ganga Sandhu,47,F,Ahmedabad,2,Teacher,6-10L,143,622,5,False,False,False,2014-09-20,Mid Income Salaried
+CUST000815,Vincent Ravel,32,F,Vadodara,2,Banker,15-25L,154,695,7,True,False,False,2013-10-25,HNI
+CUST000816,Quincy Sankaran,51,F,Delhi,1,Software Engineer,6-10L,47,720,8,True,False,False,2022-08-09,Mid Income Salaried
+CUST000817,Ayush Hora,62,M,Mumbai,1,Software Engineer,6-10L,121,669,9,True,False,False,2016-07-11,Mid Income Salaried
+CUST000818,Pushti Ramachandran,39,F,Hyderabad,1,Business Owner,25L+,20,778,6,True,False,False,2024-10-27,HNI
+CUST000819,Tanish Jha,33,M,Visakhapatnam,2,Business Owner,6-10L,172,773,10,True,False,False,2012-05-03,Mid Income Salaried
+CUST000820,Dev Chaudry,27,F,Bhopal,2,Government Employee,10-15L,118,717,9,True,False,False,2016-10-09,Mid Income Salaried
+CUST000821,Jasmit Nanda,29,F,Indore,2,Teacher,3-6L,84,730,9,True,False,False,2019-07-26,Mass Market
+CUST000822,Tanvi Comar,34,F,Surat,2,Teacher,10-15L,91,713,7,True,False,False,2018-12-28,Mid Income Salaried
+CUST000823,Vrishti Wable,29,M,Kolkata,1,Business Owner,15-25L,18,713,8,False,False,False,2024-12-26,HNI
+CUST000824,Lipika Ramanathan,39,M,Ahmedabad,2,Banker,10-15L,94,715,6,True,False,False,2018-09-29,Mid Income Salaried
+CUST000825,Ijaya Pandey,61,F,Kolkata,1,Software Engineer,10-15L,103,708,9,True,False,False,2018-01-02,Mid Income Salaried
+CUST000826,Orinder Mishra,26,F,Pune,1,Teacher,3-6L,47,736,4,True,False,False,2022-08-09,Mass Market
+CUST000827,Krish Munshi,35,M,Bhopal,2,Consultant,3-6L,174,769,8,True,False,False,2012-03-04,Mass Market
+CUST000828,William Mody,32,M,Mumbai,1,Consultant,10-15L,127,677,7,False,False,False,2016-01-13,Mid Income Salaried
+CUST000829,Qadim Prakash,47,F,Pune,1,Software Engineer,15-25L,157,689,4,True,False,False,2013-07-27,HNI
+CUST000830,Yasti Rama,32,M,Lucknow,2,Consultant,10-15L,101,606,9,True,False,False,2018-03-03,Mid Income Salaried
+CUST000831,Lakshit Rajagopal,44,F,Pune,1,Government Employee,6-10L,63,776,7,True,False,False,2021-04-16,Mid Income Salaried
+CUST000832,Quincy Sur,39,F,Nagpur,2,Doctor,25L+,148,765,8,True,False,False,2014-04-23,HNI
+CUST000833,Ojas Suri,56,M,Hyderabad,1,Teacher,3-6L,137,795,6,True,False,False,2015-03-19,Mass Market
+CUST000834,Logan Grover,32,F,Hyderabad,1,Banker,6-10L,172,653,6,True,False,False,2012-05-03,Mid Income Salaried
+CUST000835,Shravya Bera,43,F,Kolkata,1,Business Owner,15-25L,139,836,10,True,False,False,2015-01-18,HNI
+CUST000836,Aditya Sundaram,35,F,Kolkata,1,Designer,10-15L,110,680,8,False,False,False,2017-06-06,Mid Income Salaried
+CUST000837,Robert Rajagopalan,39,M,Bhopal,2,Teacher,3-6L,155,771,9,True,False,False,2013-09-25,Mass Market
+CUST000838,Nilima Swamy,55,M,Pune,1,Business Owner,6-10L,149,776,6,True,False,False,2014-03-24,Mid Income Salaried
+CUST000839,Sachi Suresh,43,F,Mumbai,1,Doctor,6-10L,35,656,7,True,False,False,2023-08-04,Mid Income Salaried
+CUST000840,Fitan Balasubramanian,28,M,Bangalore,1,Business Owner,10-15L,73,684,9,True,False,False,2020-06-20,Mid Income Salaried
+CUST000841,Brinda Bali,31,M,Hyderabad,1,Software Engineer,10-15L,171,732,7,True,False,False,2012-06-02,Mid Income Salaried
+CUST000842,Umang Yogi,43,M,Kolkata,1,Designer,3-6L,138,900,7,True,False,False,2015-02-17,Mass Market
+CUST000843,Om Shankar,53,M,Mumbai,1,Government Employee,15-25L,108,740,5,True,False,False,2017-08-05,HNI
+CUST000844,Yasti Chowdhury,39,M,Bhopal,2,Business Owner,6-10L,91,824,8,True,False,False,2018-12-28,Mid Income Salaried
+CUST000845,Amrita Peri,35,M,Bangalore,1,Banker,3-6L,105,823,6,True,False,False,2017-11-03,Mass Market
+CUST000846,Ridhi Kamdar,52,F,Delhi,1,Software Engineer,6-10L,102,744,7,True,False,False,2018-02-01,Mid Income Salaried
+CUST000847,Harsh Kota,44,M,Vadodara,2,Designer,3-6L,117,695,4,True,False,False,2016-11-08,Mass Market
+CUST000848,Bachittar Sengupta,48,F,Kolkata,1,Business Owner,15-25L,166,789,8,False,False,False,2012-10-30,HNI
+CUST000849,Ijaya Chahal,35,M,Bangalore,1,Business Owner,3-6L,28,655,7,True,False,False,2024-03-01,Mass Market
+CUST000850,Jacob Khalsa,65,F,Vadodara,2,Government Employee,10-15L,136,824,9,True,False,False,2015-04-18,Mid Income Salaried
+CUST000851,Indali Sangha,28,M,Mumbai,1,Government Employee,3-6L,5,733,9,True,False,True,2026-01-20,Mass Market
+CUST000852,Liam Jhaveri,30,M,Bangalore,1,Teacher,3-6L,75,548,4,True,True,True,2020-04-21,Mass Market
+CUST000853,Daniel Panchal,49,M,Bangalore,1,Banker,25L+,171,698,9,False,False,False,2012-06-02,HNI
+CUST000854,Om Naik,67,M,Bangalore,1,Doctor,15-25L,36,801,4,True,False,False,2023-07-05,HNI
+CUST000855,Bimala Loke,27,F,Ahmedabad,2,Designer,10-15L,67,705,7,True,False,False,2020-12-17,Mid Income Salaried
+CUST000856,Krishna Sabharwal,41,F,Chennai,1,Software Engineer,10-15L,180,804,9,True,False,False,2011-09-06,Mid Income Salaried
+CUST000857,Aradhana Date,39,M,Indore,2,Government Employee,6-10L,88,665,8,True,False,False,2019-03-28,Mid Income Salaried
+CUST000858,Zaid Dhingra,57,M,Hyderabad,1,Business Owner,3-6L,54,635,5,True,False,False,2022-01-11,Mass Market
+CUST000859,Yug Ramaswamy,28,F,Kolkata,1,Software Engineer,6-10L,113,772,8,True,False,False,2017-03-08,Mid Income Salaried
+CUST000860,Lucky Luthra,46,F,Hyderabad,1,Government Employee,3-6L,21,722,4,True,False,False,2024-09-27,Mass Market
+CUST000861,Keya Seth,41,F,Hyderabad,1,Doctor,15-25L,41,737,7,False,False,False,2023-02-05,HNI
+CUST000862,Girik Rau,36,F,Pune,1,Business Owner,10-15L,103,853,3,True,False,False,2018-01-02,Mid Income Salaried
+CUST000863,Jyoti Sha,43,F,Bangalore,1,Designer,6-10L,20,665,9,True,False,False,2024-10-27,Mid Income Salaried
+CUST000864,Falak Agate,38,M,Mumbai,1,Designer,6-10L,94,740,6,True,False,False,2018-09-29,Mid Income Salaried
+CUST000865,Tara Parmar,29,F,Indore,2,Banker,6-10L,90,724,7,True,False,False,2019-01-27,Mid Income Salaried
+CUST000866,Mitali Kamdar,50,F,Kolkata,1,Government Employee,3-6L,13,619,7,True,False,False,2025-05-25,Mass Market
+CUST000867,Siddharth Talwar,53,M,Hyderabad,1,Business Owner,10-15L,94,634,8,True,False,False,2018-09-29,Mid Income Salaried
+CUST000868,Ekantika Mander,39,F,Kochi,2,Doctor,3-6L,9,721,5,True,False,False,2025-09-22,Mass Market
+CUST000869,Kalpit Sundaram,27,M,Delhi,1,Government Employee,6-10L,118,878,7,True,True,True,2016-10-09,Mid Income Salaried
+CUST000870,Chanakya Batra,35,M,Bangalore,1,Designer,3-6L,170,758,9,True,False,False,2012-07-02,Mass Market
+CUST000871,Tripti Babu,46,M,Kolkata,1,Teacher,3-6L,21,642,4,True,False,False,2024-09-27,Mass Market
+CUST000872,Nakul Sastry,30,M,Ahmedabad,2,Software Engineer,15-25L,161,518,9,True,False,False,2013-03-29,HNI
+CUST000873,Aadi Sangha,52,M,Chennai,1,Government Employee,10-15L,81,768,8,True,False,False,2019-10-24,Mid Income Salaried
+CUST000874,Kevin Mittal,34,F,Hyderabad,1,Teacher,3-6L,155,714,7,True,False,False,2013-09-25,Mass Market
+CUST000875,Anusha Chander,48,M,Bangalore,1,Banker,10-15L,176,794,5,True,False,False,2012-01-04,Mid Income Salaried
+CUST000876,Zashil Butala,49,M,Chennai,1,Banker,10-15L,57,663,9,True,False,False,2021-10-13,Mid Income Salaried
+CUST000877,Noah Ben,34,F,Indore,2,Teacher,3-6L,109,743,8,True,False,False,2017-07-06,Mass Market
+CUST000878,Dalaja Kaur,28,F,Kolkata,1,Software Engineer,15-25L,13,775,8,True,False,False,2025-05-25,HNI
+CUST000879,Gavin Chandran,38,M,Delhi,1,Government Employee,3-6L,127,691,6,True,False,False,2016-01-13,Mass Market
+CUST000880,Tanay Sood,54,F,Mumbai,1,Software Engineer,15-25L,109,692,5,True,False,False,2017-07-06,HNI
+CUST000881,Kevin Kara,49,M,Mumbai,1,Teacher,6-10L,64,745,6,True,True,True,2021-03-17,Mid Income Salaried
+CUST000882,Aditya Anand,43,M,Lucknow,2,Government Employee,6-10L,25,755,7,True,True,True,2024-05-30,Mid Income Salaried
+CUST000883,Jai Sami,58,M,Mumbai,1,Teacher,3-6L,138,719,4,True,False,False,2015-02-17,Mass Market
+CUST000884,Vanya Bobal,36,M,Jaipur,2,Banker,10-15L,171,783,8,True,False,False,2012-06-02,Mid Income Salaried
+CUST000885,Leela Chakraborty,34,M,Hyderabad,1,Designer,6-10L,43,727,3,True,False,False,2022-12-07,Mid Income Salaried
+CUST000886,Harshil Munshi,39,M,Kolkata,1,Government Employee,3-6L,160,634,7,True,False,False,2013-04-28,Mass Market
+CUST000887,Chandani Devan,42,F,Mumbai,1,Teacher,10-15L,127,849,2,True,False,False,2016-01-13,Mid Income Salaried
+CUST000888,Kiaan Dhar,20,M,Hyderabad,1,Government Employee,6-10L,110,681,6,True,False,False,2017-06-06,Mid Income Salaried
+CUST000889,Abhiram Gala,21,F,Bangalore,1,Banker,6-10L,28,730,9,True,False,False,2024-03-01,Mid Income Salaried
+CUST000890,Indali Kala,42,M,Ahmedabad,2,Teacher,3-6L,152,716,10,True,False,False,2013-12-24,Mass Market
+CUST000891,Nisha Savant,32,F,Indore,2,Government Employee,3-6L,98,724,4,True,False,False,2018-06-01,Mass Market
+CUST000892,Gabriel Chaudhry,50,M,Pune,1,Government Employee,3-6L,35,695,8,True,True,True,2023-08-04,Mass Market
+CUST000893,Jatin Rajagopalan,29,F,Mumbai,1,Consultant,15-25L,120,719,6,True,False,False,2016-08-10,HNI
+CUST000894,Pushti Murty,30,M,Indore,2,Doctor,10-15L,166,717,5,False,False,False,2012-10-30,Mid Income Salaried
+CUST000895,Yug Malhotra,41,F,Nagpur,2,Government Employee,6-10L,136,731,8,True,False,False,2015-04-18,Mid Income Salaried
+CUST000896,Yuvraj Mane,44,M,Surat,2,Teacher,3-6L,112,567,6,True,False,False,2017-04-07,Mass Market
+CUST000897,Charvi Jha,24,F,Delhi,1,Software Engineer,15-25L,149,842,6,True,True,True,2014-03-24,HNI
+CUST000898,Manya Merchant,29,M,Hyderabad,1,Software Engineer,3-6L,138,710,4,True,False,False,2015-02-17,Mass Market
+CUST000899,Wriddhish Talwar,37,F,Bangalore,1,Consultant,6-10L,24,758,6,True,False,False,2024-06-29,Mid Income Salaried
+CUST000900,Isaiah Khosla,42,F,Mumbai,1,Software Engineer,3-6L,78,630,4,True,False,False,2020-01-22,Mass Market
+CUST000901,Ekavir Wable,41,F,Mumbai,1,Government Employee,3-6L,120,689,9,True,True,True,2016-08-10,Mass Market
+CUST000902,Jalsa Nadig,32,F,Bangalore,1,Software Engineer,10-15L,106,730,9,True,False,False,2017-10-04,Mid Income Salaried
+CUST000903,Lila Salvi,30,M,Delhi,1,Banker,15-25L,21,816,6,False,False,False,2024-09-27,HNI
+CUST000904,Orinder Sinha,33,M,Delhi,1,Doctor,6-10L,72,725,5,True,False,False,2020-07-20,Mid Income Salaried
+CUST000905,Anay Bir,55,M,Ahmedabad,2,Government Employee,10-15L,17,769,9,False,False,False,2025-01-25,Mid Income Salaried
+CUST000906,Adweta Kale,39,M,Bangalore,1,Government Employee,6-10L,122,723,6,True,False,False,2016-06-11,Mid Income Salaried
+CUST000907,Darpan Rao,47,M,Ahmedabad,2,Business Owner,10-15L,55,691,6,False,False,False,2021-12-12,Mid Income Salaried
+CUST000908,Yachana Sagar,27,F,Ahmedabad,2,Business Owner,10-15L,151,704,8,True,False,False,2014-01-23,Mid Income Salaried
+CUST000909,Neelima Butala,27,F,Ahmedabad,2,Software Engineer,15-25L,131,803,2,True,False,False,2015-09-15,HNI
+CUST000910,Arunima Chacko,20,F,Delhi,1,Designer,6-10L,137,597,5,True,False,False,2015-03-19,Mid Income Salaried
+CUST000911,Farhan Vaidya,34,M,Bangalore,1,Business Owner,6-10L,175,634,4,True,False,False,2012-02-03,Mid Income Salaried
+CUST000912,Nachiket Yadav,46,M,Mumbai,1,Government Employee,6-10L,48,593,8,False,False,False,2022-07-10,Mid Income Salaried
+CUST000913,Mahika Bhatti,52,M,Mumbai,1,Teacher,3-6L,40,676,6,True,False,False,2023-03-07,Mass Market
+CUST000914,Rajeshri Khare,52,F,Delhi,1,Doctor,6-10L,177,667,8,False,False,False,2011-12-05,Mid Income Salaried
+CUST000915,Yash Chadha,52,M,Pune,1,Software Engineer,10-15L,8,615,8,True,True,True,2025-10-22,Mid Income Salaried
+CUST000916,Jack Setty,69,F,Chennai,1,Banker,6-10L,108,672,7,True,False,False,2017-08-05,Mid Income Salaried
+CUST000917,Dayamai Gill,30,M,Nagpur,2,Software Engineer,6-10L,138,611,6,True,False,False,2015-02-17,Mid Income Salaried
+CUST000918,Advik Devan,32,M,Hyderabad,1,Banker,3-6L,69,654,9,True,False,False,2020-10-18,Mass Market
+CUST000919,Nihal Taneja,23,F,Mumbai,1,Software Engineer,6-10L,119,798,9,True,False,False,2016-09-09,Mid Income Salaried
+CUST000920,Zansi Lad,41,F,Kolkata,1,Software Engineer,25L+,180,798,10,True,False,False,2011-09-06,HNI
+CUST000921,Kamya Date,26,M,Kolkata,1,Business Owner,3-6L,69,759,6,True,False,False,2020-10-18,Mass Market
+CUST000922,Jacob Balan,57,F,Delhi,1,Banker,25L+,40,655,8,True,False,False,2023-03-07,HNI
+CUST000923,Pushti Magar,37,F,Kolkata,1,Business Owner,25L+,106,620,9,True,False,False,2017-10-04,HNI
+CUST000924,Adya Bose,43,F,Hyderabad,1,Government Employee,3-6L,142,646,8,True,False,False,2014-10-20,Mass Market
+CUST000925,Tamanna Vaidya,24,F,Delhi,1,Doctor,25L+,149,717,6,True,False,False,2014-03-24,HNI
+CUST000926,Christopher Tata,25,F,Delhi,1,Government Employee,6-10L,125,776,9,True,False,False,2016-03-13,Mid Income Salaried
+CUST000927,Jhalak Dugar,29,M,Kochi,2,Doctor,6-10L,59,779,7,True,False,False,2021-08-14,Mid Income Salaried
+CUST000928,Harshil D’Alia,58,F,Kochi,2,Doctor,6-10L,74,761,7,True,False,False,2020-05-21,Mid Income Salaried
+CUST000929,Yashodhara Agate,40,M,Delhi,1,Software Engineer,25L+,103,672,8,True,False,False,2018-01-02,HNI
+CUST000930,Advik Konda,51,F,Pune,1,Business Owner,3-6L,112,722,8,True,True,True,2017-04-07,Mass Market
+CUST000931,Urmi Patla,21,F,Chennai,1,Banker,3-6L,117,723,8,True,False,False,2016-11-08,Mass Market
+CUST000932,Mason Gola,45,F,Visakhapatnam,2,Software Engineer,10-15L,76,707,8,True,False,False,2020-03-22,Mid Income Salaried
+CUST000933,Oni Kapur,34,F,Ahmedabad,2,Consultant,3-6L,153,852,5,True,False,True,2013-11-24,Mass Market
+CUST000934,Yuvraj Saha,46,F,Ahmedabad,2,Banker,25L+,19,605,6,True,False,False,2024-11-26,HNI
+CUST000935,Anika Brahmbhatt,37,M,Ahmedabad,2,Software Engineer,6-10L,145,705,6,True,False,False,2014-07-22,Mid Income Salaried
+CUST000936,Jagdish Thakkar,31,F,Ahmedabad,2,Teacher,3-6L,100,799,9,True,True,True,2018-04-02,Mass Market
+CUST000937,Praneel Kapoor,46,M,Bangalore,1,Government Employee,3-6L,146,625,3,True,False,False,2014-06-22,Mass Market
+CUST000938,Nandini Biswas,32,F,Hyderabad,1,Software Engineer,3-6L,166,736,6,True,False,False,2012-10-30,Mass Market
+CUST000939,Barkha Mukhopadhyay,53,F,Pune,1,Business Owner,3-6L,179,686,4,True,False,False,2011-10-06,Mass Market
+CUST000940,Gabriel Shan,28,F,Bangalore,1,Business Owner,6-10L,95,705,7,True,False,False,2018-08-30,Mid Income Salaried
+CUST000941,Jyoti Iyer,19,F,Bangalore,1,Doctor,25L+,33,616,5,True,False,False,2023-10-03,HNI
+CUST000942,Daksha Kibe,58,F,Chennai,1,Government Employee,6-10L,40,759,8,True,False,False,2023-03-07,Mid Income Salaried
+CUST000943,Jyoti Tak,25,M,Pune,1,Government Employee,3-6L,95,763,7,True,False,False,2018-08-30,Mass Market
+CUST000944,Yatan Dora,39,M,Bangalore,1,Designer,3-6L,166,753,9,True,False,False,2012-10-30,Mass Market
+CUST000945,Nimrat Bajwa,44,F,Delhi,1,Government Employee,6-10L,45,663,7,True,False,False,2022-10-08,Mid Income Salaried
+CUST000946,Hiral Andra,34,M,Delhi,1,Software Engineer,6-10L,179,784,7,True,False,False,2011-10-06,Mid Income Salaried
+CUST000947,Aarav Puri,39,M,Hyderabad,1,Government Employee,3-6L,75,662,4,True,False,False,2020-04-21,Mass Market
+CUST000948,Hemang Jha,51,M,Jaipur,2,Teacher,3-6L,131,698,9,True,False,False,2015-09-15,Mass Market
+CUST000949,Oni Swamy,62,F,Hyderabad,1,Banker,6-10L,22,860,9,True,False,False,2024-08-28,Mid Income Salaried
+CUST000950,Lucky Mammen,18,F,Ahmedabad,2,Business Owner,3-6L,95,771,9,True,False,False,2018-08-30,Mass Market
+CUST000951,Caleb Kata,47,M,Kolkata,1,Banker,10-15L,10,643,7,True,False,False,2025-08-23,Mid Income Salaried
+CUST000952,Kashish Shanker,28,M,Delhi,1,Doctor,3-6L,56,732,8,False,False,False,2021-11-12,Mass Market
+CUST000953,Girish Tiwari,24,M,Chennai,1,Banker,3-6L,126,632,9,True,False,False,2016-02-12,Mass Market
+CUST000954,Meera Borde,32,M,Kochi,2,Business Owner,3-6L,67,642,10,True,False,False,2020-12-17,Mass Market
+CUST000955,Radhika De,50,F,Delhi,1,Consultant,25L+,55,652,9,False,False,False,2021-12-12,HNI
+CUST000956,Bishakha Lal,55,M,Mumbai,1,Teacher,3-6L,74,691,10,True,False,False,2020-05-21,Mass Market
+CUST000957,Maya Narain,37,M,Pune,1,Business Owner,6-10L,28,781,3,True,False,False,2024-03-01,Mid Income Salaried
+CUST000958,Sneha Magar,38,M,Nagpur,2,Teacher,3-6L,140,758,7,False,False,True,2014-12-19,Mass Market
+CUST000959,Falan Jain,38,M,Delhi,1,Software Engineer,15-25L,124,754,7,True,False,False,2016-04-12,HNI
+CUST000960,Ikbal Dugal,39,M,Kochi,2,Doctor,15-25L,100,649,6,True,False,False,2018-04-02,HNI
+CUST000961,Nitesh Sengupta,49,F,Delhi,1,Teacher,3-6L,31,720,8,True,False,True,2023-12-02,Mass Market
+CUST000962,Dipta Ray,46,F,Lucknow,2,Software Engineer,10-15L,24,738,8,True,False,True,2024-06-29,Mid Income Salaried
+CUST000963,Ishita Johal,26,F,Hyderabad,1,Banker,6-10L,116,732,8,True,False,False,2016-12-08,Mid Income Salaried
+CUST000964,Darika Sheth,31,F,Delhi,1,Doctor,15-25L,124,730,7,True,False,False,2016-04-12,HNI
+CUST000965,Jagdish Chana,53,M,Pune,1,Business Owner,6-10L,136,749,5,True,False,False,2015-04-18,Mid Income Salaried
+CUST000966,Daksha Baria,52,F,Kolkata,1,Doctor,3-6L,53,697,8,True,False,True,2022-02-10,Mass Market
+CUST000967,Falak Divan,58,F,Chennai,1,Teacher,3-6L,111,735,6,True,False,False,2017-05-07,Mass Market
+CUST000968,Yuvraj Parekh,31,F,Mumbai,1,Government Employee,3-6L,173,824,9,False,False,False,2012-04-03,Mass Market
+CUST000969,Yochana Bawa,56,M,Jaipur,2,Software Engineer,10-15L,30,709,5,True,False,False,2024-01-01,Mid Income Salaried
+CUST000970,Abha Ghosh,36,M,Coimbatore,2,Designer,3-6L,16,797,10,True,True,True,2025-02-24,Mass Market
+CUST000971,Nidhi Sethi,28,M,Bangalore,1,Doctor,6-10L,86,756,8,True,False,False,2019-05-27,Mid Income Salaried
+CUST000972,Girindra Shere,31,F,Bangalore,1,Designer,10-15L,122,662,7,True,False,False,2016-06-11,Mid Income Salaried
+CUST000973,Logan Dara,23,F,Chennai,1,Teacher,3-6L,141,648,7,True,False,False,2014-11-19,Mass Market
+CUST000974,David Kapadia,53,M,Hyderabad,1,Business Owner,6-10L,83,700,6,True,True,True,2019-08-25,Mid Income Salaried
+CUST000975,Rudra Rattan,34,F,Surat,2,Banker,6-10L,80,721,8,True,False,False,2019-11-23,Mid Income Salaried
+CUST000976,Frado Lad,36,F,Bangalore,1,Doctor,10-15L,148,771,7,True,False,False,2014-04-23,Mid Income Salaried
+CUST000977,Anthony Bhattacharyya,42,F,Nagpur,2,Business Owner,6-10L,43,760,3,True,False,False,2022-12-07,Mid Income Salaried
+CUST000978,Sachi Dave,35,M,Chennai,1,Doctor,10-15L,75,802,5,True,False,False,2020-04-21,Mid Income Salaried
+CUST000979,Garima Das,37,F,Visakhapatnam,2,Government Employee,3-6L,152,740,8,True,False,False,2013-12-24,Mass Market
+CUST000980,Triya Bedi,26,M,Bangalore,1,Business Owner,6-10L,94,691,4,True,False,False,2018-09-29,Mid Income Salaried
+CUST000981,Rachita Rana,55,F,Pune,1,Government Employee,6-10L,154,585,9,False,False,False,2013-10-25,Mid Income Salaried
+CUST000982,Ayushman Raja,56,F,Bangalore,1,Designer,6-10L,8,771,3,True,False,False,2025-10-22,Mid Income Salaried
+CUST000983,Orinder Pandya,38,M,Mumbai,1,Teacher,6-10L,110,722,6,True,False,True,2017-06-06,Mid Income Salaried
+CUST000984,Rachit Maharaj,36,M,Bangalore,1,Government Employee,3-6L,102,732,8,True,False,False,2018-02-01,Mass Market
+CUST000985,Sanaya Dixit,27,F,Lucknow,2,Government Employee,6-10L,131,857,9,True,False,False,2015-09-15,Mid Income Salaried
+CUST000986,Yatan Merchant,53,F,Delhi,1,Government Employee,6-10L,22,825,9,True,False,False,2024-08-28,Mid Income Salaried
+CUST000987,Nisha Srinivas,29,M,Chennai,1,Software Engineer,6-10L,60,810,4,True,False,False,2021-07-15,Mid Income Salaried
+CUST000988,Gagan Mammen,23,M,Nagpur,2,Teacher,3-6L,20,657,8,True,False,False,2024-10-27,Mass Market
+CUST000989,Laksh Saini,30,F,Bangalore,1,Business Owner,10-15L,169,716,10,True,False,False,2012-08-01,Mid Income Salaried
+CUST000990,Zaid Bahl,36,M,Chennai,1,Banker,6-10L,67,714,9,True,False,True,2020-12-17,Mid Income Salaried
+CUST000991,Jagrati Srinivasan,41,F,Hyderabad,1,Government Employee,10-15L,135,670,8,True,False,False,2015-05-18,Mid Income Salaried
+CUST000992,Hemangini Thakkar,35,M,Mumbai,1,Banker,15-25L,139,808,8,True,False,False,2015-01-18,HNI
+CUST000993,Lipika Madan,47,F,Coimbatore,2,Teacher,3-6L,121,769,9,True,False,False,2016-07-11,Mass Market
+CUST000994,Atharv Nagar,33,F,Delhi,1,Teacher,6-10L,19,649,9,True,False,False,2024-11-26,Mid Income Salaried
+CUST000995,Ayushman Mand,60,M,Pune,1,Software Engineer,3-6L,156,798,5,True,False,False,2013-08-26,Mass Market
+CUST000996,Urmi Wagle,36,F,Delhi,1,Software Engineer,3-6L,82,727,8,True,False,False,2019-09-24,Mass Market
+CUST000997,Viraj Dutta,59,F,Jaipur,2,Government Employee,3-6L,72,608,8,True,False,False,2020-07-20,Mass Market
+CUST000998,Yug Khosla,30,M,Kolkata,1,Consultant,3-6L,13,717,8,True,True,True,2025-05-25,Mass Market
+CUST000999,Daksh Kanda,58,M,Mumbai,1,Designer,6-10L,19,738,9,False,False,False,2024-11-26,Mid Income Salaried
+CUST001000,Isha Ghose,23,M,Kochi,2,Consultant,15-25L,38,783,6,True,False,False,2023-05-06,HNI

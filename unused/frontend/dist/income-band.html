@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Income Band Viewer</title>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: #f4f5f7; color: #1a1d23; padding: 24px;
+  }
+  .header {
+    display: flex; align-items: center; justify-content: space-between;
+    margin-bottom: 24px; flex-wrap: wrap; gap: 12px;
+  }
+  .header h1 { font-size: 24px; font-weight: 700; }
+  .header p { color: #6b7280; font-size: 14px; margin-top: 4px; }
+  .search-bar {
+    display: flex; gap: 8px; align-items: center;
+    background: #fff; padding: 8px 16px; border-radius: 8px;
+    border: 1px solid #e5e7eb; min-width: 280px;
+  }
+  .search-bar input {
+    border: none; outline: none; font-size: 14px; width: 100%;
+    background: transparent; color: #1a1d23;
+  }
+  .search-bar input::placeholder { color: #9ca3af; }
+  .stats-row {
+    display: flex; gap: 16px; margin-bottom: 20px; flex-wrap: wrap;
+  }
+  .stat-card {
+    background: #fff; border-radius: 10px; padding: 16px 20px;
+    flex: 1; min-width: 140px; box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  .stat-card .num { font-size: 28px; font-weight: 700; color: #2563eb; }
+  .stat-card .label { font-size: 12px; color: #6b7280; margin-top: 4px; }
+  .table-container {
+    background: #fff; border-radius: 10px; overflow: hidden;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06);
+  }
+  table { width: 100%; border-collapse: collapse; }
+  thead { background: #f9fafb; }
+  th {
+    text-align: left; padding: 12px 16px; font-size: 12px;
+    font-weight: 600; color: #6b7280; text-transform: uppercase;
+    letter-spacing: 0.05em; border-bottom: 1px solid #e5e7eb;
+  }
+  td {
+    padding: 12px 16px; font-size: 14px; border-bottom: 1px solid #f3f4f6;
+  }
+  tr:hover td { background: #f9fafb; }
+  .band-badge {
+    display: inline-block; padding: 3px 10px; border-radius: 999px;
+    font-size: 13px; font-weight: 600;
+  }
+  .segment-tag {
+    display: inline-block; padding: 2px 8px; border-radius: 4px;
+    font-size: 11px; font-weight: 600; color: #fff;
+  }
+  .loading { text-align: center; padding: 60px 20px; color: #6b7280; }
+  .loading .spinner {
+    width: 32px; height: 32px; border: 3px solid #e5e7eb;
+    border-top-color: #2563eb; border-radius: 50%;
+    animation: spin 0.8s linear infinite; margin: 0 auto 12px;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .error {
+    text-align: center; padding: 40px 20px; color: #dc2626;
+  }
+  .pagination {
+    display: flex; align-items: center; justify-content: center;
+    gap: 8px; padding: 16px; border-top: 1px solid #e5e7eb;
+  }
+  .pagination button {
+    padding: 6px 14px; border: 1px solid #e5e7eb; border-radius: 6px;
+    background: #fff; cursor: pointer; font-size: 13px; color: #374151;
+  }
+  .pagination button:hover:not(:disabled) { background: #f3f4f6; }
+  .pagination button:disabled { opacity: 0.5; cursor: default; }
+  .pagination .page-info { font-size: 13px; color: #6b7280; }
+  .filter-bar {
+    display: flex; gap: 8px; margin-bottom: 16px; flex-wrap: wrap;
+  }
+  .filter-btn {
+    padding: 6px 14px; border-radius: 999px; border: 1px solid #e5e7eb;
+    background: #fff; cursor: pointer; font-size: 12px; font-weight: 500;
+    transition: all 0.15s;
+  }
+  .filter-btn.active {
+    background: #2563eb; color: #fff; border-color: #2563eb;
+  }
+  .filter-btn:hover:not(.active) { background: #f3f4f6; }
+</style>
+</head>
+<body>
+
+<div class="header">
+  <div>
+    <h1>Income Band Viewer</h1>
+    <p>Customer income distribution across all bands</p>
+  </div>
+  <div class="search-bar">
+    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#9ca3af" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+    <input type="text" id="search" placeholder="Search by name or ID..." oninput="applyFilters()" />
+  </div>
+</div>
+
+<div class="stats-row" id="stats"></div>
+
+<div class="filter-bar" id="filters"></div>
+
+<div class="table-container">
+  <div id="content">
+    <div class="loading">
+      <div class="spinner"></div>
+      Loading income band data...
+    </div>
+  </div>
+</div>
+
+<script>
+let allCustomers = [];
+const PAGE_SIZE = 50;
+let currentPage = 1;
+let activeBand = null;
+
+async function loadData() {
+  try {
+    const res = await fetch('/api/v1/customers/income-bands');
+    if (!res.ok) throw new Error('Failed to load data');
+    const data = await res.json();
+    allCustomers = data.customers || [];
+    renderStats();
+    renderFilters();
+    applyFilters();
+  } catch (err) {
+    document.getElementById('content').innerHTML =
+      `<div class="error"><strong>Error:</strong> ${err.message}<br><br>
+       <button onclick="loadData()" style="padding:8px 20px;border:1px solid #e5e7eb;border-radius:6px;background:#fff;cursor:pointer">Retry</button></div>`;
+  }
+}
+
+function renderStats() {
+  const bands = {};
+  allCustomers.forEach(c => {
+    const b = c.income_band || 'Unknown';
+    bands[b] = (bands[b] || 0) + 1;
+  });
+  const sorted = Object.entries(bands).sort((a, b) => b[1] - a[1]);
+  let html = `<div class="stat-card"><div class="num">${allCustomers.length}</div><div class="label">Total Customers</div></div>`;
+  sorted.forEach(([band, count]) => {
+    html += `<div class="stat-card"><div class="num">${count}</div><div class="label">${band}</div></div>`;
+  });
+  document.getElementById('stats').innerHTML = html;
+}
+
+function bandColor(band) {
+  const map = {
+    '0-3L': '#ef4444', '3-6L': '#f97316', '6-10L': '#eab308',
+    '10-15L': '#22c55e', '15-25L': '#14b8a6', '25L+': '#3b82f6',
+    '30-50L': '#8b5cf6', '50L-1Cr': '#a855f7', '1Cr+': '#ec4899',
+  };
+  return map[band] || '#6b7280';
+}
+
+function segmentForBand(band) {
+  if (!band) return 'Unknown';
+  const b = band.trim();
+  if (['15-25L', '25L+'].includes(b)) return { label: 'Premium', color: '#3b82f6' };
+  if (b === '10-15L') return { label: 'Affluent', color: '#22c55e' };
+  if (b === '6-10L') return { label: 'Mass Affluent', color: '#eab308' };
+  if (['0-3L', '3-6L'].includes(b)) return { label: 'Mass', color: '#6b7280' };
+  return { label: 'HNI', color: '#8b5cf6' };
+}
+
+function renderFilters() {
+  const bands = [...new Set(allCustomers.map(c => c.income_band || 'Unknown').filter(Boolean))].sort();
+  let html = `<button class="filter-btn${!activeBand ? ' active' : ''}" onclick="setBand(null)">All</button>`;
+  bands.forEach(b => {
+    html += `<button class="filter-btn${activeBand === b ? ' active' : ''}" onclick="setBand('${b}')">${b}</button>`;
+  });
+  document.getElementById('filters').innerHTML = html;
+}
+
+function setBand(band) {
+  activeBand = band;
+  currentPage = 1;
+  renderFilters();
+  applyFilters();
+}
+
+function applyFilters() {
+  const q = document.getElementById('search').value.toLowerCase().trim();
+  let filtered = allCustomers;
+
+  if (activeBand) {
+    filtered = filtered.filter(c => c.income_band === activeBand);
+  }
+
+  if (q) {
+    filtered = filtered.filter(c =>
+      c.name.toLowerCase().includes(q) || c.customer_id.toLowerCase().includes(q)
+    );
+  }
+
+  renderTable(filtered);
+}
+
+function renderTable(data) {
+  const total = data.length;
+  const totalPages = Math.ceil(total / PAGE_SIZE) || 1;
+  if (currentPage > totalPages) currentPage = totalPages;
+
+  const start = (currentPage - 1) * PAGE_SIZE;
+  const page = data.slice(start, start + PAGE_SIZE);
+
+  const container = document.getElementById('content');
+
+  if (!page.length) {
+    container.innerHTML = '<div class="error">No customers match your filters.</div>';
+    return;
+  }
+
+  let html = `<table>
+    <thead><tr>
+      <th>Customer ID</th>
+      <th>Name</th>
+      <th>Income Band</th>
+      <th>Segment</th>
+    </tr></thead><tbody>`;
+
+  page.forEach(c => {
+    const sg = segmentForBand(c.income_band);
+    html += `<tr>
+      <td style="font-family:monospace;font-size:13px">${c.customer_id}</td>
+      <td><strong>${c.name}</strong></td>
+      <td><span class="band-badge" style="background:${bandColor(c.income_band)}15;color:${bandColor(c.income_band)}">${c.income_band || '—'}</span></td>
+      <td><span class="segment-tag" style="background:${sg.color}">${sg.label}</span></td>
+    </tr>`;
+  });
+
+  html += '</tbody></table>';
+
+  html += `<div class="pagination">
+    <button onclick="changePage(-1)" ${currentPage <= 1 ? 'disabled' : ''}>Previous</button>
+    <span class="page-info">Page ${currentPage} of ${totalPages} (${total} customers)</span>
+    <button onclick="changePage(1)" ${currentPage >= totalPages ? 'disabled' : ''}>Next</button>
+  </div>`;
+
+  container.innerHTML = html;
+}
+
+function changePage(delta) {
+  currentPage += delta;
+  applyFilters();
+}
+
+loadData();
+</script>
+</body>
+</html>
